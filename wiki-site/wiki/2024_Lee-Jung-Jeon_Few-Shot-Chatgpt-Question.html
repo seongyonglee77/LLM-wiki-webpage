@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Few-shot is enough: exploring ChatGPT prompt engineering method for automatic question generation in english education | Research LLM Wiki</title><meta name="description" content="A design and development study builds a two-dimensional prompt matrix for generating English reading questions with ChatGPT and validates it with experts and teachers, finding weak results for some yes-no and cloze types.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap"><link rel="stylesheet" href="../wiki.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="rail"><a class="brand" href="../index.html">Research LLM Wiki</a>
+<button class="menu" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"><form class="quick" action="../index.html" role="search"><input name="q" type="search" aria-label="Search the wiki" placeholder="Search" autocomplete="off"></form><nav aria-label="Wiki"><a href="../index.html">Search<span></span></a><a href="../papers.html" aria-current=page>Papers<span>1,138</span></a><a href="../wiki/overviews/index.html">Overviews<span>7</span></a><a href="../wiki/questions/index.html">Questions<span>5</span></a><a href="../wiki/concepts/index.html">Concepts<span>11</span></a><a href="../wiki/theories/index.html">Theories<span>165</span></a><a href="../wiki/methods/index.html">Methods<span>70</span></a><a href="../wiki/projects/index.html">Projects<span>4</span></a><a href="../about.html">About<span></span></a></nav><a class="back" href="https://seongyonglee77.github.io/research-site/">Seongyong Lee&#x27;s website</a></div></header>
+<main id="main"><article class="paper"><header><p class="kind">Paper summary</p><h1>Few-shot is enough: exploring ChatGPT prompt engineering method for automatic question generation in english education</h1>
+<p class="authors">Lee, Unggi; Jung, Haewon; Jeon, Younghoon; Sohn, Younghoon; Hwang, Wonhee; Moon, Jewoong; Kim, Hyeoncheol</p><p class="by">2024. <em>Education and Information Technologies</em>, 29(9), 11483-11515</p>
+<p class="lead">A design and development study builds a two-dimensional prompt matrix for generating English reading questions with ChatGPT and validates it with experts and teachers, finding weak results for some yes-no and cloze types.</p>
+<p class="acts"><a class="btn solid" href="https://doi.org/10.1007/s10639-023-12249-8">Read the original paper</a></p>
+<ul class="tags"><li><a href="../index.html?q=automatic question generation">automatic question generation</a></li><li><a href="../index.html?q=prompt engineering">prompt engineering</a></li><li><a href="../index.html?q=ChatGPT">ChatGPT</a></li><li><a href="../index.html?q=English reading assessment">English reading assessment</a></li><li><a href="../index.html?q=design and development research">design and development research</a></li><li><a href="../index.html?q=expert validation">expert validation</a></li></ul></header>
+<div class="cols"><div class="text"><section><h2>At a glance</h2><dl><dt>Purpose</dt><dd><p>To design and validate a prompt engineering protocol for automatic generation of English reading comprehension questions.</p></dd><dt>Background (Theory &amp; Literature Review)</dt><dd><p>Reading question taxonomies, AQG and prompt engineering.</p></dd><dt>Method</dt><dd><p>Korean English education; two Korean SAT passages (one literary, one non-literary).</p></dd><dt>Findings</dt><dd><p>Cloze prompts failed in the first round. The model was changed after validation. Teachers questioned yes-no items.</p></dd><dt>Discussion &amp; Conclusion</dt><dd><p>Teachers keep the evaluative role. ChatGPT may highlight irrelevant details. Validation should be built into AQG.</p>
+<p>ChatGPT-based question generation is presented as a teacher-AI collaboration that requires guidance and AI literacy training.</p></dd></dl></section>
+<section class="detail"><h2>Detailed summary</h2><nav class="toc" aria-label="Sections"><a href="#d-research-problem-and-purpose">Research Problem and Purpose</a><a href="#d-gaps-research-questions">Gaps &amp; Research Questions</a><a href="#d-theoretical-framework">Theoretical Framework</a><a href="#d-methodology">Methodology</a><a href="#d-theory-literature-review">Theory &amp; Literature Review</a><a href="#d-findings">Findings</a><a href="#d-discussion">Discussion</a><a href="#d-unique-contributions">Unique Contributions</a><a href="#d-key-claims">Key Claims</a><a href="#d-limitations">Limitations</a><a href="#d-conclusion">Conclusion</a><a href="#d-future-work">Future Work</a></nav><section id="d-research-problem-and-purpose"><h3>Research Problem and Purpose</h3><p>To design and validate a prompt engineering protocol for automatic generation of English reading comprehension questions.</p></section><section id="d-gaps-research-questions"><h3>Gaps &amp; Research Questions</h3><ul><li>Gap: AQG research lacks theoretical grounding and validated evaluation, especially for prompt-based methods in English education.
+</li><li>RQ1: What is the optimal design and integration of a prompt engineering method for creating English reading problems?
+</li><li>RQ2: To what extent can the protocol yield high validity and reliability?
+</li><li class="quote">“there is a dearth of empirical studies evaluating the merits of prompt-based learning for AQG”
+</li><li class="quote">“To what extent can a prompt engineering protocol with generated English problems yield high validity and reliability?”
+</li></ul></section><section id="d-theoretical-framework"><h3>Theoretical Framework</h3><p>Design and development research (Richey and Klein) and Day and Park's (2005) reading question taxonomy.</p>
+<ul><li class="quote">“we adopted the design and development research (DDR) methodology”
+</li></ul></section><section id="d-methodology"><h3>Methodology</h3><h4>Context</h4>
+<p>Korean English education; two Korean SAT passages (one literary, one non-literary).</p>
+<h4>Participants</h4>
+<p>Five experts (two NLP, three English education) and in-service middle and high school English teachers (nine listed; eight stated in the results).</p>
+<h4>Data Sources</h4>
+<p>Four-point Likert ratings, open-ended responses and 60-minute expert interviews.</p>
+<h4>Procedure</h4>
+<p>Prototype with GPT-3, expert validation, revision and switch to ChatGPT, then teacher validation.</p>
+<h4>Analysis Methods</h4>
+<p>Means, content validity index and inter-rater agreement with 0.8 thresholds.</p>
+<h4>Method Evidence</h4>
+<ul><li class="quote">“We assembled a total of five experts”
+</li><li class="quote">“We set a threshold of 0.8, which is indicated as a valid score”
+</li></ul></section><section id="d-theory-literature-review"><h3>Theory &amp; Literature Review</h3><p>Reading question taxonomies, AQG and prompt engineering.</p>
+<ul><li class="claim">Existing AQG has quality and evaluation problems.
+<ul><li class="reading">Motivating problems.
+</li><li class="quote">“(a) the inadequate quality of question generation and (b) the low validity and reliability of evaluation methods”
+</li><li class="why"><b>Why it matters.</b> Validation need.
+</li></ul>
+</li><li class="claim">Question writing is demanding for teachers.
+<ul><li class="reading">Teacher workload.
+</li><li class="quote">“Crafting good reading comprehension questions is no easy task.”
+</li><li class="why"><b>Why it matters.</b> Support rationale.
+</li></ul>
+</li><li class="claim">Manual creation can limit variety and introduce bias.
+<ul><li class="reading">Claimed benefit of automation.
+</li><li class="quote">“potentially leading to biases in selecting English questions”
+</li><li class="why"><b>Why it matters.</b> Assessment design.
+</li></ul>
+</li></ul></section><section id="d-findings"><h3>Findings</h3><p>Validation outcomes and revisions.</p>
+<ul><li class="claim">Cloze prompts failed in the first round.
+<ul><li class="reading">Weakness of early prompts.
+</li><li class="quote">“All cloze questions received low CVI scores”
+</li><li class="why"><b>Why it matters.</b> Type-specific limits.
+</li></ul>
+</li><li class="claim">The model was changed after validation.
+<ul><li class="reading">Design revision.
+</li><li class="quote">“we transitioned from using the GPT-3 model to ChatGPT.”
+</li><li class="why"><b>Why it matters.</b> Comparability of rounds.
+</li></ul>
+</li><li class="claim">Teachers questioned yes-no items.
+<ul><li class="reading">Teacher judgement.
+</li><li class="quote">“`yes-no' questions generated by ChatGPT were deemed less appropriate for regular English classes”
+</li><li class="why"><b>Why it matters.</b> Fit to classroom.
+</li></ul>
+</li></ul></section><section id="d-discussion"><h3>Discussion</h3><p>Teacher-AI collaboration and design implications.</p>
+<ul><li class="claim">Teachers keep the evaluative role.
+<ul><li class="reading">Human oversight.
+</li><li class="quote">“teachers still need to maintain their pivotal role in evaluating and refining AI-generated content.”
+</li><li class="why"><b>Why it matters.</b> Teacher agency.
+</li></ul>
+</li><li class="claim">ChatGPT may highlight irrelevant details.
+<ul><li class="reading">Purpose-question weakness.
+</li><li class="quote">“Instead of accurately pinpointing the main intent, ChatGPT might highlight irrelevant details”
+</li><li class="why"><b>Why it matters.</b> Revision need.
+</li></ul>
+</li><li class="claim">Validation should be built into AQG.
+<ul><li class="reading">Design principle.
+</li><li class="quote">“it is crucial to prioritize validation in future AQG research”
+</li><li class="why"><b>Why it matters.</b> Quality assurance.
+</li></ul>
+</li></ul></section><section id="d-unique-contributions"><h3>Unique Contributions</h3><p>A validated prompt matrix mapping question forms to comprehension types for English reading.</p></section><section id="d-key-claims"><h3>Key Claims</h3><ul><li>A form-by-comprehension matrix guides prompt selection.
+</li><li>Teacher ratings across prompts averaged 3.35 with CVI 0.89.
+</li><li>Some multiple-choice yes-no and cloze prompts fell below the validity threshold.
+</li><li>Teachers need to review and revise generated questions.
+</li></ul></section><section id="d-limitations"><h3>Limitations</h3><p>Small expert and teacher groups, no classroom testing with students, focus on GPT-3 and ChatGPT and untested transfer, as the authors note.</p>
+<ul><li class="quote">“the proposed approach has not been tested in real classrooms.”
+</li></ul></section><section id="d-conclusion"><h3>Conclusion</h3><p>ChatGPT-based question generation is presented as a teacher-AI collaboration that requires guidance and AI literacy training.</p>
+<ul><li class="quote">“by providing educators with practical guidance and AI literacy training.”
+</li></ul></section><section id="d-future-work"><h3>Future Work</h3><ul><li>Test with students in classrooms.
+</li><li>Compare other generation technologies and contexts.
+</li><li>Study teachers' adoption qualitatively.
+</li></ul></section></section>
+
+<p class="note">Summary written with AI from the paper's text. Quotations were matched to that text. The reference details still await a final check. Read and cite the original paper, not this page.</p></div>
+<aside aria-label="Connections"><h2>Overviews</h2><ul><li><a href="overviews/ai-language-education.html">AI and Language Education: A Comprehensive Map</a></li><li><a href="overviews/genai-teacher-education.html">GenAI and Language Teacher Education</a></li></ul><h2>Questions</h2><ul><li><a href="questions/how-should-teachers-design-genai-tasks.html">How Should Teachers Design GenAI Tasks?</a></li></ul><h2>Concepts</h2><ul><li><a href="concepts/design-based-learning.html">Design-Based Learning and Metaverse</a></li><li><a href="concepts/human-ai-complementarity.html">Human–AI complementarity</a></li></ul><h2>Methods</h2><ul><li><a href="methods/design-and-development-research.html">Design and Development Research</a></li><li><a href="methods/interviews.html">Interviews</a></li><li><a href="methods/questionnaire-survey.html">Questionnaire Survey</a></li></ul><h2>Closest papers</h2><ul><li><a href="2024_Tseng-Lin_Chatgpt-Efl-Course-Design.html">Enhancing English as a Foreign Language (EFL) Learners&#x27; Writing with ChatGPT: A University-Level Course Design</a> <span>Tseng &amp; Lin, 2024</span></li><li><a href="2024_Bijker-Merkouris-Dowling_Chatgpt-Automated-Qualitative-Research.html">ChatGPT for Automated Qualitative Research: Content Analysis</a> <span>Bijker et al., 2024</span></li><li><a href="2024_Choi-Kim-Lee_Instructional-Design-Strengths.html">Utilizing Generative AI for Instructional Design: Exploring Strengths, Weaknesses, Opportunities, and Threats</a> <span>Choi et al., 2024</span></li><li><a href="2024_Walter_Prompt-Engineering-Critical-Thinking.html">Embracing the future of Artificial Intelligence in the classroom: the relevance of AI literacy, prompt engineering, and critical thinking in modern education</a> <span>Walter, 2024</span></li><li><a href="2024_Woo-Wang-Guo_Students-Motivation.html">Teaching EFL students to write with ChatGPT: Students&#x27; motivation to learn, cognitive load, and satisfaction with the learning process</a> <span>Woo et al., 2024</span></li></ul></aside></div></article></main><script src="../wiki.js"></script></body></html>

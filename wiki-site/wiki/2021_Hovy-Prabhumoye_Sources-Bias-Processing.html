@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five sources of bias in natural language processing | Research LLM Wiki</title><meta name="description" content="The article summarises five places where bias enters NLP systems (data, annotation, input representation, models and research design) with counter-measures.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap"><link rel="stylesheet" href="../wiki.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="rail"><a class="brand" href="../index.html">Research LLM Wiki</a>
+<button class="menu" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"><form class="quick" action="../index.html" role="search"><input name="q" type="search" aria-label="Search the wiki" placeholder="Search" autocomplete="off"></form><nav aria-label="Wiki"><a href="../index.html">Search<span></span></a><a href="../papers.html" aria-current=page>Papers<span>1,138</span></a><a href="../wiki/overviews/index.html">Overviews<span>7</span></a><a href="../wiki/questions/index.html">Questions<span>5</span></a><a href="../wiki/concepts/index.html">Concepts<span>11</span></a><a href="../wiki/theories/index.html">Theories<span>165</span></a><a href="../wiki/methods/index.html">Methods<span>70</span></a><a href="../wiki/projects/index.html">Projects<span>4</span></a><a href="../about.html">About<span></span></a></nav><a class="back" href="https://seongyonglee77.github.io/research-site/">Seongyong Lee&#x27;s website</a></div></header>
+<main id="main"><article class="paper"><header><p class="kind">Paper summary</p><h1>Five sources of bias in natural language processing</h1>
+<p class="authors">Hovy, Dirk; Prabhumoye, Shrimai</p><p class="by">2021. <em>Language and Linguistics Compass</em>, 15(8), e12432</p>
+<p class="lead">The article summarises five places where bias enters NLP systems (data, annotation, input representation, models and research design) with counter-measures.</p>
+<p class="acts"><a class="btn solid" href="https://doi.org/10.1111/lnc3.12432">Read the original paper</a></p>
+<ul class="tags"><li><a href="../index.html?q=algorithmic bias">algorithmic bias</a></li><li><a href="../index.html?q=natural language processing">natural language processing</a></li><li><a href="../index.html?q=selection bias">selection bias</a></li><li><a href="../index.html?q=label bias">label bias</a></li><li><a href="../index.html?q=semantic bias">semantic bias</a></li><li><a href="../index.html?q=overamplification">overamplification</a></li><li><a href="../index.html?q=research design bias">research design bias</a></li><li><a href="../index.html?q=language variation">language variation</a></li></ul></header>
+<div class="cols"><div class="text"><section><h2>At a glance</h2><dl><dt>Purpose</dt><dd><p>To give a simple, actionable summary of recent work on demographically grounded bias in NLP.</p></dd><dt>Background (Theory &amp; Literature Review)</dt><dd><p>Why bias arises.</p></dd><dt>Method</dt><dd><p>Narrative overview of NLP research.</p></dd><dt>Findings</dt><dd><p>Data produce selection bias. Annotator mismatch produces label bias. Models amplify bias.</p></dd><dt>Discussion &amp; Conclusion</dt><dd><p>English is over-exposed. Debiasing often only masks. Better data alone is insufficient.</p>
+<p>Methods exist to mitigate all five sources, but research design bias demands the most self-examination.</p></dd></dl></section>
+<section class="detail"><h2>Detailed summary</h2><nav class="toc" aria-label="Sections"><a href="#d-research-problem-and-purpose">Research Problem and Purpose</a><a href="#d-gaps-research-questions">Gaps &amp; Research Questions</a><a href="#d-theoretical-framework">Theoretical Framework</a><a href="#d-methodology">Methodology</a><a href="#d-theory-literature-review">Theory &amp; Literature Review</a><a href="#d-findings">Findings</a><a href="#d-discussion">Discussion</a><a href="#d-unique-contributions">Unique Contributions</a><a href="#d-key-claims">Key Claims</a><a href="#d-limitations">Limitations</a><a href="#d-conclusion">Conclusion</a><a href="#d-future-work">Future Work</a></nav><section id="d-research-problem-and-purpose"><h3>Research Problem and Purpose</h3><p>To give a simple, actionable summary of recent work on demographically grounded bias in NLP.</p></section><section id="d-gaps-research-questions"><h3>Gaps &amp; Research Questions</h3><ul><li>Where can bias occur in NLP systems?
+</li><li>How can each source be mitigated?
+</li><li class="quote">“We outline five sources where bias can occur in NLP systems”
+</li></ul></section><section id="d-theoretical-framework"><h3>Theoretical Framework</h3><p>Bias defined, following Shah et al. (2020), as a mismatch between ideal and actual distributions of labels and user attributes.</p>
+<ul><li class="quote">“focuses on the mismatch of ideal and actual distributions of labels and user attributes in training and application of a system”
+</li></ul></section><section id="d-methodology"><h3>Methodology</h3><h4>Context</h4>
+<p>Narrative overview of NLP research.</p>
+<h4>Participants</h4>
+<p>Not applicable; no participants.</p>
+<h4>Data Sources</h4>
+<p>Prior literature, including Hovy and Spruit (2016), Shah et al. (2020) and ACL ethics workshops.</p>
+<h4>Procedure</h4>
+<p>The pipeline is walked through source by source with examples and counter-measures.</p>
+<h4>Analysis Methods</h4>
+<p>Conceptual synthesis.</p>
+<h4>Method Evidence</h4>
+<ul><li>No direct quotation: Narrative overview with no method section.
+</li></ul></section><section id="d-theory-literature-review"><h3>Theory &amp; Literature Review</h3><p>Why bias arises.</p>
+<ul><li class="claim">Tools ignore demographic variation.
+<ul><li class="reading">Standard-language assumption.
+</li><li class="quote">“current NLP tools fail to incorporate demographic variation”
+</li><li class="why"><b>Why it matters.</b> Learner and regional varieties.
+</li></ul>
+</li><li class="claim">Bias is not inherently good or bad.
+<ul><li class="reading">Contextual judgement.
+</li><li class="quote">“'bias' per se is neither good nor bad”
+</li><li class="why"><b>Why it matters.</b> Nuance in AI literacy.
+</li></ul>
+</li><li class="claim">Use has outrun understanding.
+<ul><li class="reading">Responsibility.
+</li><li class="quote">“Our tools, for better or for worse, are used in everyday life.”
+</li><li class="why"><b>Why it matters.</b> Ethics.
+</li></ul>
+</li></ul></section><section id="d-findings"><h3>Findings</h3><p>The five sources.</p>
+<ul><li class="claim">Data produce selection bias.
+<ul><li class="reading">Source one.
+</li><li class="quote">“This is the issue of selection bias , which is rooted in data.”
+</li><li class="why"><b>Why it matters.</b> Representation.
+</li></ul>
+</li><li class="claim">Annotator mismatch produces label bias.
+<ul><li class="reading">Source two.
+</li><li class="quote">“Annotation can introduce bias in various forms through a mismatch of the annotator population with the data.”
+</li><li class="why"><b>Why it matters.</b> Norms in labelling.
+</li></ul>
+</li><li class="claim">Models amplify bias.
+<ul><li class="reading">Source four.
+</li><li class="quote">“This issue is bias overamplification , which is rooted in the models themselves.”
+</li><li class="why"><b>Why it matters.</b> Beyond data fixes.
+</li></ul>
+</li></ul></section><section id="d-discussion"><h3>Discussion</h3><p>Design and remedies.</p>
+<ul><li class="claim">English is over-exposed.
+<ul><li class="reading">Source five.
+</li><li class="quote">“most NLP research is still in and on English”
+</li><li class="why"><b>Why it matters.</b> Linguistic equity.
+</li></ul>
+</li><li class="claim">Debiasing often only masks.
+<ul><li class="reading">Limits of fixes.
+</li><li class="quote">“biases are usually masked, not entirely removed, by these methods”
+</li><li class="why"><b>Why it matters.</b> Caution.
+</li></ul>
+</li><li class="claim">Better data alone is insufficient.
+<ul><li class="reading">Ongoing work.
+</li><li class="quote">“Simply using 'better' training data is not a feasible long-term solution”
+</li><li class="why"><b>Why it matters.</b> Monitoring.
+</li></ul>
+</li></ul></section><section id="d-unique-contributions"><h3>Unique Contributions</h3><p>A compact five-part map of NLP bias linked to practical counter-measures.</p></section><section id="d-key-claims"><h3>Key Claims</h3><ul><li>Training data carry demographic selection bias.
+</li><li>Annotation introduces label bias.
+</li><li>Embeddings and language models carry semantic bias.
+</li><li>Models can overamplify bias.
+</li><li>Research design over-focuses on English.
+</li></ul></section><section id="d-limitations"><h3>Limitations</h3><p>A selective overview that the authors call necessarily incomplete; no systematic search.</p>
+<ul><li class="quote">“While the overview here is necessarily incomplete, it is a starting point on the issue.”
+</li></ul></section><section id="d-conclusion"><h3>Conclusion</h3><p>Methods exist to mitigate all five sources, but research design bias demands the most self-examination.</p>
+<ul><li class="quote">“The most difficult might be bias from research design”
+</li></ul></section><section id="d-future-work"><h3>Future Work</h3><ul><li>Monitor data sets throughout their lifecycle.
+</li><li>State which languages are studied.
+</li><li>Use varied evaluation settings and metrics.
+</li><li>Keep humans in the design lifecycle.
+</li></ul></section></section>
+
+<p class="note">Summary written with AI from the paper's text. Quotations were matched to that text. The reference details still await a final check. Read and cite the original paper, not this page.</p></div>
+<aside aria-label="Connections"><h2>Overviews</h2><ul><li><a href="overviews/critical-ai-literacy.html">Critical AI Literacy and Global Englishes</a></li></ul><h2>Questions</h2><ul><li><a href="questions/how-can-ai-support-global-englishes.html">How Can AI Support or Undermine Global Englishes?</a></li></ul><h2>Concepts</h2><ul><li><a href="concepts/critical-ai-literacy.html">Critical AI literacy</a></li><li><a href="concepts/global-englishes.html">Global Englishes and ELF</a></li></ul><h2>Methods</h2><ul><li><a href="methods/literature-review.html">Literature Review</a></li></ul><h2>Closest papers</h2><ul><li><a href="2025_Jenks_Cultural-Other-Trust-Bias.html">Communicating the cultural other: trust and bias in generative AI and large language models</a> <span>Jenks, 2025</span></li><li><a href="2023_Martin-Wright_Bias-Speech.html">Bias in Automatic Speech Recognition: The Case of African American Language</a> <span>Martin &amp; Wright, 2023</span></li><li><a href="2009_Jenkins_Lingua-Franca-Attitudes.html">English as a lingua franca: interpretations and attitudes</a> <span>Jenkins, 2009</span></li><li><a href="2009_Park_Fever-Korea.html">&#x27;English fever&#x27; in South Korea: its history and symptoms</a> <span>Park, 2009</span></li><li><a href="2022_De-Costa-Green-Eneix-Li_Problematizing-Policy-Transnational.html">Problematizing EMI language policy in a transnational world: China&#x27;s entry into the global higher education market</a> <span>De Costa et al., 2022</span></li></ul></aside></div></article></main><script src="../wiki.js"></script></body></html>

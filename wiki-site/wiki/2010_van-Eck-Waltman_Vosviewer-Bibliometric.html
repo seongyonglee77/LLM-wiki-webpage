@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Software survey: VOSviewer, a computer program for bibliometric mapping | Research LLM Wiki</title><meta name="description" content="The paper introduces VOSviewer, which builds distance-based maps with the VOS mapping technique and offers label, density, cluster density and scatter views, and demonstrates it on a co-citation map of 5,000 journals.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap"><link rel="stylesheet" href="../wiki.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="rail"><a class="brand" href="../index.html">Research LLM Wiki</a>
+<button class="menu" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"><form class="quick" action="../index.html" role="search"><input name="q" type="search" aria-label="Search the wiki" placeholder="Search" autocomplete="off"></form><nav aria-label="Wiki"><a href="../index.html">Search<span></span></a><a href="../papers.html" aria-current=page>Papers<span>1,138</span></a><a href="../wiki/overviews/index.html">Overviews<span>7</span></a><a href="../wiki/questions/index.html">Questions<span>5</span></a><a href="../wiki/concepts/index.html">Concepts<span>11</span></a><a href="../wiki/theories/index.html">Theories<span>165</span></a><a href="../wiki/methods/index.html">Methods<span>70</span></a><a href="../wiki/projects/index.html">Projects<span>4</span></a><a href="../about.html">About<span></span></a></nav><a class="back" href="https://seongyonglee77.github.io/research-site/">Seongyong Lee&#x27;s website</a></div></header>
+<main id="main"><article class="paper"><header><p class="kind">Paper summary</p><h1>Software survey: VOSviewer, a computer program for bibliometric mapping</h1>
+<p class="authors">van Eck, Nees Jan; Waltman, Ludo</p><p class="by">2010. <em>Scientometrics</em>, 84(2), 523-538</p>
+<p class="lead">The paper introduces VOSviewer, which builds distance-based maps with the VOS mapping technique and offers label, density, cluster density and scatter views, and demonstrates it on a co-citation map of 5,000 journals.</p>
+<p class="acts"><a class="btn solid" href="https://doi.org/10.1007/s11192-009-0146-3">Read the original paper</a></p>
+<ul class="tags"><li><a href="../index.html?q=bibliometric mapping">bibliometric mapping</a></li><li><a href="../index.html?q=science mapping">science mapping</a></li><li><a href="../index.html?q=visualization">visualization</a></li><li><a href="../index.html?q=VOSviewer">VOSviewer</a></li><li><a href="../index.html?q=VOS mapping technique">VOS mapping technique</a></li><li><a href="../index.html?q=journal co-citation analysis">journal co-citation analysis</a></li></ul></header>
+<div class="cols"><div class="text"><section><h2>At a glance</h2><dl><dt>Purpose</dt><dd><p>To present VOSviewer, a free program for constructing and viewing bibliometric maps: its display functionality, parts of its technical implementation, and its handling of large maps.</p></dd><dt>Background (Theory &amp; Literature Review)</dt><dd><p>The paper situates itself in bibliometric mapping, separates construction from graphical representation, and reviews distance-based versus graph-based maps.</p></dd><dt>Method</dt><dd><p>Software description from the Centre for Science and Technology Studies, Leiden University.</p></dd><dt>Findings</dt><dd><p>VOSviewer offers several views of a map and scales to very large maps. Normalisation uses association strength, not cosine or Jaccard. A co-citation map of 5,000 journals showed a roughly circular structure with identifiable major fields.</p></dd><dt>Discussion &amp; Conclusion</dt><dd><p>In the 232-journal example, VOSviewer's map was easier to interpret than SPSS and Pajek maps. The map's shape seems to reflect the data more than the mapping technique. Zooming is needed to examine detail in large maps.</p>
+<p>The authors conclude that VOSviewer is especially useful for displaying large bibliometric maps in an easy-to-interpret way and expect to rely on it in future research.</p></dd></dl></section>
+<section class="detail"><h2>Detailed summary</h2><nav class="toc" aria-label="Sections"><a href="#d-research-problem-and-purpose">Research Problem and Purpose</a><a href="#d-gaps-research-questions">Gaps &amp; Research Questions</a><a href="#d-theoretical-framework">Theoretical Framework</a><a href="#d-methodology">Methodology</a><a href="#d-theory-literature-review">Theory &amp; Literature Review</a><a href="#d-findings">Findings</a><a href="#d-discussion">Discussion</a><a href="#d-unique-contributions">Unique Contributions</a><a href="#d-key-claims">Key Claims</a><a href="#d-limitations">Limitations</a><a href="#d-conclusion">Conclusion</a><a href="#d-future-work">Future Work</a></nav><section id="d-research-problem-and-purpose"><h3>Research Problem and Purpose</h3><p>To present VOSviewer, a free program for constructing and viewing bibliometric maps: its display functionality, parts of its technical implementation, and its handling of large maps.</p></section><section id="d-gaps-research-questions"><h3>Gaps &amp; Research Questions</h3><p>Gap: the bibliometric literature attends mostly to map construction and much less to graphical representation, and common programs display large maps poorly. No formal research questions.</p>
+<ul><li class="quote">“In the bibliometric literature, most attention is paid to the construction of bibliometric maps.”
+</li></ul></section><section id="d-theoretical-framework"><h3>Theoretical Framework</h3><p>No theory; the technical basis is the VOS (visualization of similarities) mapping technique with association-strength normalisation.</p>
+<ul><li class="quote">“To construct a map, VOSviewer uses the VOS mapping technique”
+</li></ul></section><section id="d-methodology"><h3>Methodology</h3><h4>Context</h4>
+<p>Software description from the Centre for Science and Technology Studies, Leiden University.</p>
+<h4>Participants</h4>
+<p>Not applicable: no human participants.</p>
+<h4>Data Sources</h4>
+<p>A co-citation data set of 232 journals (Thomson Reuters subject categories) for the functionality overview; about 17.5 million Web of Science citations for a map of 5,000 journals.</p>
+<h4>Procedure</h4>
+<p>Map construction in three steps: similarity matrix from the co-occurrence matrix; VOS mapping of the similarity matrix; translation, rotation and reflection for consistent output. Citations in the large demonstration were source normalised.</p>
+<h4>Analysis Methods</h4>
+<p>Association-strength similarity; constrained optimisation solved with a majorization algorithm (SMACOF variant); Gaussian kernel density for density views.</p>
+<h4>Method Evidence</h4>
+<ul><li class="quote">“The construction of a map is a process that consists of three steps.”
+</li></ul></section><section id="d-theory-literature-review"><h3>Theory &amp; Literature Review</h3><p>The paper situates itself in bibliometric mapping, separates construction from graphical representation, and reviews distance-based versus graph-based maps.</p>
+<ul><li class="claim">Graphical representation of maps has received much less attention than their construction.
+<ul><li class="reading">Most published maps use simple displays from general programs.
+</li><li class="quote">“The graphical representation of bibliometric maps receives considerably less attention.”
+</li><li class="why"><b>Why it matters.</b> This is the gap the software addresses.
+</li></ul>
+</li><li class="claim">Simple representations become inadequate as maps grow.
+<ul><li class="reading">Zoom, labelling algorithms and density views are needed for large maps.
+</li><li class="quote">“for such maps simple graphical representations are inadequate.”
+</li><li class="why"><b>Why it matters.</b> Motivates the design choices.
+</li></ul>
+</li><li class="claim">The authors judge distance-based maps better than graph-based maps for reading relation strength and supports only the former.
+<ul><li class="reading">This is the authors' stated opinion.
+</li><li class="quote">“In VOSviewer, we have chosen to support only distance-based maps.”
+</li><li class="why"><b>Why it matters.</b> Explains a design restriction users should know.
+</li></ul>
+</li></ul></section><section id="d-findings"><h3>Findings</h3><p>The software's functionality, implementation and large-scale demonstration.</p>
+<ul><li class="claim">VOSviewer offers several views of a map and scales to very large maps.
+<ul><li class="reading">Label, density, cluster density and scatter views serve different reading purposes.
+</li><li class="quote">“VOSviewer can easily construct maps that contain several thousands of items, and it can display maps that contain more than 10,000 items.”
+</li><li class="why"><b>Why it matters.</b> Defines what the tool can do.
+</li></ul>
+</li><li class="claim">Normalisation uses association strength, not cosine or Jaccard.
+<ul><li class="reading">Similarity reflects observed relative to expected co-occurrence.
+</li><li class="quote">“it uses a similarity measure known as the association strength”
+</li><li class="why"><b>Why it matters.</b> Methods sections using VOSviewer should report this.
+</li></ul>
+</li><li class="claim">A co-citation map of 5,000 journals showed a roughly circular structure with identifiable major fields.
+<ul><li class="reading">The demonstration shows readable global and, with zoom, local structure.
+</li><li class="quote">“the map has a more or less circular structure.”
+</li><li class="why"><b>Why it matters.</b> Evidence of large-map handling, not of validity testing.
+</li></ul>
+</li></ul></section><section id="d-discussion"><h3>Discussion</h3><p>The authors compare their output with other programs and prior journal maps.</p>
+<ul><li class="claim">In the 232-journal example, VOSviewer's map was easier to interpret than SPSS and Pajek maps.
+<ul><li class="reading">The comparison is a visual judgement by the developers.
+</li><li class="quote">“It is clear that the map shown in Fig. 4 is much easier to interpret than the maps shown in Figs. 1 and 2.”
+</li><li class="why"><b>Why it matters.</b> Bounds the superiority claim.
+</li></ul>
+</li><li class="claim">The map's shape seems to reflect the data more than the mapping technique.
+<ul><li class="reading">The authors contrast this with the VxOrd-based circular maps of Boyack et al.; the wording is hedged.
+</li><li class="quote">“The general shape of our map seems to have been determined by the data rather than by the mapping technique that we used.”
+</li><li class="why"><b>Why it matters.</b> It concerns artefacts in science maps.
+</li></ul>
+</li><li class="claim">Zooming is needed to examine detail in large maps.
+<ul><li class="reading">Viewing functions, not only layout, support interpretation.
+</li><li class="quote">“Without the zoom functionality of a computer program such as VOSviewer, only the global structure of a map can be inspected”
+</li><li class="why"><b>Why it matters.</b> The main practical implication.
+</li></ul>
+</li></ul></section><section id="d-unique-contributions"><h3>Unique Contributions</h3><p>Introduces a freely available viewer and constructor for large bibliometric maps and documents its mapping and density-view computations.</p></section><section id="d-key-claims"><h3>Key Claims</h3><ul><li>VOSviewer pays special attention to graphical representation, unlike most mapping programs.
+</li><li>It can construct maps of several thousand items and display more than 10,000.
+</li><li>It displays any two-dimensional distance-based map and constructs VOS maps.
+</li><li>It gives easier-to-interpret maps than SPSS and Pajek in the demonstrated example.
+</li></ul></section><section id="d-limitations"><h3>Limitations</h3><p>No limitations section. The paper is written by the software's developers, compares it with SPSS and Pajek by visual demonstration only, and supports only distance-based, two-dimensional maps.</p>
+<ul><li>No direct quotation: The paper has no limitations section or statement.
+</li></ul></section><section id="d-conclusion"><h3>Conclusion</h3><p>The authors conclude that VOSviewer is especially useful for displaying large bibliometric maps in an easy-to-interpret way and expect to rely on it in future research.</p>
+<ul><li class="quote">“The functionality of VOSviewer is especially useful for displaying large bibliometric maps in an easy-to-interpret way.”
+</li></ul></section><section id="d-future-work"><h3>Future Work</h3><p>The authors expect to rely on VOSviewer in future bibliometric mapping research and hope others benefit; no specific research agenda is set.</p></section></section>
+
+<p class="note">Summary written with AI from the paper's text. Quotations were matched to that text. The reference details still await a final check. Read and cite the original paper, not this page.</p></div>
+<aside aria-label="Connections"><h2>Overviews</h2><ul><li><a href="overviews/ai-language-education.html">AI and Language Education: A Comprehensive Map</a></li></ul><h2>Methods</h2><ul><li><a href="methods/bibliometric-analysis.html">Bibliometric Analysis</a></li></ul><h2>Closest papers</h2><ul><li><a href="2024_Xu-Tan_Visual-Conceptualizations-Chatgpt.html">Beyond words: L2 writing teachers&#x27; visual conceptualizations of ChatGPT in teaching and learning</a> <span>Xu &amp; Tan, 2024</span></li><li><a href="2017_Hyland_Metadiscourse-Going.html">Metadiscourse: What is it and where is it going?</a> <span>Hyland, 2017</span></li><li><a href="2023_Liang-Hwang-Chen_Artificial-Intelligence-Language-Education-Research-Foci.html">Roles and research foci of artificial intelligence in language education: an integrated bibliographic analysis and systematic review approach</a> <span>Liang et al., 2023</span></li><li><a href="2024_Wang-Wang-Zhu_Systematic-Literature.html">Artificial intelligence in education: A systematic literature review</a> <span>Wang et al., 2024</span></li></ul></aside></div></article></main><script src="../wiki.js"></script></body></html>

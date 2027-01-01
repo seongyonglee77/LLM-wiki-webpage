@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Artificial intelligence and multimodal data in the service of human decision-making: A case study in debate tutoring | Research LLM Wiki</title><meta name="description" content="A case study in debate tutoring combines transparent logistic regression with openSMILE audio predictions to make expert tutors&#x27; intuitive judgements more explicit, and reports that multimodal models classify candidates&#x27; scores more accurately than unimodal ones, on a small sample.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap"><link rel="stylesheet" href="../wiki.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="rail"><a class="brand" href="../index.html">Research LLM Wiki</a>
+<button class="menu" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"><form class="quick" action="../index.html" role="search"><input name="q" type="search" aria-label="Search the wiki" placeholder="Search" autocomplete="off"></form><nav aria-label="Wiki"><a href="../index.html">Search<span></span></a><a href="../papers.html" aria-current=page>Papers<span>1,138</span></a><a href="../wiki/overviews/index.html">Overviews<span>7</span></a><a href="../wiki/questions/index.html">Questions<span>5</span></a><a href="../wiki/concepts/index.html">Concepts<span>11</span></a><a href="../wiki/theories/index.html">Theories<span>165</span></a><a href="../wiki/methods/index.html">Methods<span>70</span></a><a href="../wiki/projects/index.html">Projects<span>4</span></a><a href="../about.html">About<span></span></a></nav><a class="back" href="https://seongyonglee77.github.io/research-site/">Seongyong Lee&#x27;s website</a></div></header>
+<main id="main"><article class="paper"><header><p class="kind">Paper summary</p><h1>Artificial intelligence and multimodal data in the service of human decision-making: A case study in debate tutoring</h1>
+<p class="authors">Cukurova, Mutlu; Kent, Carmel; Luckin, Rosemary</p><p class="by">2019. <em>British Journal of Educational Technology</em>, 50(6), 3032-3046</p>
+<p class="lead">A case study in debate tutoring combines transparent logistic regression with openSMILE audio predictions to make expert tutors' intuitive judgements more explicit, and reports that multimodal models classify candidates' scores more accurately than unimodal ones, on a small sample.</p>
+<p class="acts"><a class="btn solid" href="https://doi.org/10.1111/bjet.12829">Read the original paper</a></p>
+<ul class="tags"><li><a href="../index.html?q=artificial intelligence">artificial intelligence</a></li><li><a href="../index.html?q=multimodal learning analytics">multimodal learning analytics</a></li><li><a href="../index.html?q=intuitive decision-making">intuitive decision-making</a></li><li><a href="../index.html?q=debate tutoring">debate tutoring</a></li><li><a href="../index.html?q=transparent models">transparent models</a></li></ul></header>
+<div class="cols"><div class="text"><section><h2>At a glance</h2><dl><dt>Purpose</dt><dd><p>To show that AI can support expert tutors' intuitive decision-making through transparent models, and to compare unimodal and multimodal classification accuracy for tutor-candidate evaluation.</p></dd><dt>Background (Theory &amp; Literature Review)</dt><dd><p>AI roles in education, multimodal learning analytics, and intuitive decision-making.</p></dd><dt>Method</dt><dd><p>Evaluation of candidates applying to a debate-tutoring organisation; expert tutors scored candidates from 1 to 5, with consensus for discrepancies.</p></dd><dt>Findings</dt><dd><p>The full model with audio variables significantly predicts scores. The questionnaire and experience model does not significantly predict scores. Accuracy increases with multimodal data.</p></dd><dt>Discussion &amp; Conclusion</dt><dd><p>Transparent models can help tutors reflect on their own decisions. The value of the models lies in explanation more than in classification. Black-box models should not be dismissed.</p>
+<p>The authors conclude that combining predictive and transparent models can support human decision-making in tutor evaluation, and that a subservient role for AI may be more valuable in education than human replacement.</p></dd></dl></section>
+<section class="detail"><h2>Detailed summary</h2><nav class="toc" aria-label="Sections"><a href="#d-research-problem-and-purpose">Research Problem and Purpose</a><a href="#d-gaps-research-questions">Gaps &amp; Research Questions</a><a href="#d-theoretical-framework">Theoretical Framework</a><a href="#d-methodology">Methodology</a><a href="#d-theory-literature-review">Theory &amp; Literature Review</a><a href="#d-findings">Findings</a><a href="#d-discussion">Discussion</a><a href="#d-unique-contributions">Unique Contributions</a><a href="#d-key-claims">Key Claims</a><a href="#d-limitations">Limitations</a><a href="#d-conclusion">Conclusion</a><a href="#d-future-work">Future Work</a></nav><section id="d-research-problem-and-purpose"><h3>Research Problem and Purpose</h3><p>To show that AI can support expert tutors' intuitive decision-making through transparent models, and to compare unimodal and multimodal classification accuracy for tutor-candidate evaluation.</p></section><section id="d-gaps-research-questions"><h3>Gaps &amp; Research Questions</h3><ul><li>How can analytic classification models support the intuitive decision-making processes of expert tutors while they are evaluating tutor trainees?
+</li><li>What are the relative accuracies of unimodal and multimodal models in classifying tutor trainees?
+</li><li class="quote">“How can analytic classification models support the intuitive decision-making processes of expert tutors while they are evaluating tutor trainees?”
+</li></ul></section><section id="d-theoretical-framework"><h3>Theoretical Framework</h3><p>Dual-process accounts of decision-making (intuitive versus analytic), and the distinction between multimodal machine learning (automation) and multimodal learning analytics (transparency for humans).</p>
+<ul><li class="quote">“Intuitive decision-making is faster and less effortful, but as a result it is subjected to decision biases”
+</li></ul></section><section id="d-methodology"><h3>Methodology</h3><h4>Context</h4>
+<p>Evaluation of candidates applying to a debate-tutoring organisation; expert tutors scored candidates from 1 to 5, with consensus for discrepancies.</p>
+<h4>Participants</h4>
+<p>127 tutor candidates completed the questionnaire; 47 contributed audio; 41 had a human final score, an audio sample and a full survey and were used for the unimodal versus multimodal comparison.</p>
+<h4>Data Sources</h4>
+<p>Adapted psychometric questionnaire (22 questions: temperament, empathy, charisma and Big Five items) and two experience items; audio recordings analysed with openSMILE; expert tutors' scores and notes.</p>
+<h4>Procedure</h4>
+<p>Knowledge elicited from expert tutors through observations and interviews over three months; questionnaire and audio data collected; models built and compared with the human scores.</p>
+<h4>Analysis Methods</h4>
+<p>Principal components analysis of the questionnaire (four components retained), Spearman correlations for audio variables, and multinomial logistic regression with classification accuracy.</p>
+<h4>Method Evidence</h4>
+<ul><li class="quote">“we collected audio recordings of 47 candidates”
+</li><li class="quote">“The questionnaire was filled in by 127 candidates.”
+</li><li class="quote">“we used only the set of 41 candidates who had a clear human decision-making output”
+</li></ul></section><section id="d-theory-literature-review"><h3>Theory &amp; Literature Review</h3><p>AI roles in education, multimodal learning analytics, and intuitive decision-making.</p>
+<ul><li class="claim">The augmentation-versus-replacement question is contested.
+<ul><li class="reading">Authors' framing of the debate in the Abstract.
+</li><li class="quote">“Arguments about whether AI should be a human replacing technology or a human assisting technology frequently take centre stage.”
+</li><li class="why"><b>Why it matters.</b> Sets up the paper's position.
+</li></ul>
+</li><li class="claim">Multimodal machine learning aims at automation, while multimodal learning analytics aims at transparency.
+<ul><li class="reading">Authors' distinction between two research traditions.
+</li><li class="quote">“In multimodal machine learning research, the ultimate aim is to automate the decision-making process, rather than making it transparent to humans for reflection, feedback and learning opportunities.”
+</li><li class="why"><b>Why it matters.</b> Defines the positioning of the study.
+</li></ul>
+</li><li class="claim">Intuitive decision-making is fast but biased.
+<ul><li class="reading">Authors' summary of dual-process accounts.
+</li><li class="quote">“Intuitive decision-making is faster and less effortful, but as a result it is subjected to decision biases”
+</li><li class="why"><b>Why it matters.</b> Explains why tutors' judgements are hard to explain.
+</li></ul>
+</li></ul></section><section id="d-findings"><h3>Findings</h3><p>Classification results for the questionnaire, audio and combined models.</p>
+<ul><li class="claim">The full model with audio variables significantly predicts scores.
+<ul><li class="reading">Likelihood-ratio result for the audio-only model (Table 2).
+</li><li class="quote">“the model's fitting information shows that the full model significantly predicts the score, better than the intercept-only model alone”
+</li><li class="why"><b>Why it matters.</b> Shows audio carries information.
+</li></ul>
+</li><li class="claim">The questionnaire and experience model does not significantly predict scores.
+<ul><li class="reading">Result for the experience-only model (Table 1).
+</li><li class="quote">“However, the model's fitting information shows that the full model does not significantly predict the score”
+</li><li class="why"><b>Why it matters.</b> Shows the baseline is weak.
+</li></ul>
+</li><li class="claim">Accuracy increases with multimodal data.
+<ul><li class="reading">Authors' reading of Tables 2 and 4 (73.2% audio; 80.5% multimodal).
+</li><li class="quote">“The results show that the accuracy of the models built increases with multimodal data.”
+</li><li class="why"><b>Why it matters.</b> The paper's second research question.
+</li></ul>
+</li></ul></section><section id="d-discussion"><h3>Discussion</h3><p>Transparency, the value of multimodal models, and limits.</p>
+<ul><li class="claim">Transparent models can help tutors reflect on their own decisions.
+<ul><li class="reading">Authors' argument, illustrated with one candidate.
+</li><li class="quote">“Transparent decision-making models can be utilized by expert tutors to reflect upon their own decision-making processes”
+</li><li class="why"><b>Why it matters.</b> Core implication for practice.
+</li></ul>
+</li><li class="claim">The value of the models lies in explanation more than in classification.
+<ul><li class="reading">Authors' reframing of the accuracy results.
+</li><li class="quote">“Here, the value of the multimodal classification models built is not necessarily in their ability to accurately classify trainee tutors.”
+</li><li class="why"><b>Why it matters.</b> Shifts the claim from accuracy to explicability.
+</li></ul>
+</li><li class="claim">Black-box models should not be dismissed.
+<ul><li class="reading">Authors' balance between predictive and transparent approaches.
+</li><li class="quote">“This is not to criticise modern 'black-box' modelling approaches such as deep learning or machine learning”
+</li><li class="why"><b>Why it matters.</b> Frames the hybrid position.
+</li></ul>
+</li></ul></section><section id="d-unique-contributions"><h3>Unique Contributions</h3><p>Demonstrates a hybrid AI system in which non-transparent audio predictions feed transparent regression models, applied to intuitive judgements in an educational selection context.</p></section><section id="d-key-claims"><h3>Key Claims</h3><ul><li>AI can augment human decision-making in education, rather than replace it.
+</li><li>Transparent models can make expert tutors' intuitive decisions more explicit and traceable.
+</li><li>Multimodal data gives more accurate classifications than unimodal data in this context.
+</li><li>Audio (openSMILE) variables, such as nervousness and arousal, contributed to classifying scores.
+</li><li>The approach may be useful for feedback to candidates, but the evidence is from a small single context.
+</li></ul></section><section id="d-limitations"><h3>Limitations</h3><p>Small sample: 127 candidates in total, 41 in the multimodal comparison; the authors note overfitting risk and limited data for scores 4 and 5; openSMILE predictions are imperfect and the arousal measure merges correlated emotions.</p>
+<ul><li class="quote">“a relatively small sample size of 127 candidates, from which 41 were subjected to the multimodal classification”
+</li><li class="quote">“any conclusions we draw about effective debate tutor features should be approached with caution”
+</li></ul></section><section id="d-conclusion"><h3>Conclusion</h3><p>The authors conclude that combining predictive and transparent models can support human decision-making in tutor evaluation, and that a subservient role for AI may be more valuable in education than human replacement.</p>
+<ul><li class="quote">“Our results showed that models with multimodal data can accurately classify tutors”
+</li></ul></section><section id="d-future-work"><h3>Future Work</h3><ul><li>Qualitative studies of how tutors use decision-support tools.
+</li><li>Study which decisions educators want supported, and whether they want them automated.
+</li><li>Investigate how data should be presented back to educators and learners for reflection.
+</li></ul></section></section>
+
+<p class="note">Summary written with AI from the paper's text. Quotations were matched to that text. The reference details still await a final check. Read and cite the original paper, not this page.</p></div>
+<aside aria-label="Connections"><h2>Overviews</h2><ul><li><a href="overviews/teacher-agency-and-language-technology.html">Language Technology and Teacher Agency</a></li></ul><h2>Questions</h2><ul><li><a href="questions/does-ai-replace-teachers.html">Does AI Replace Teachers or Complement Them?</a></li></ul><h2>Concepts</h2><ul><li><a href="concepts/human-ai-complementarity.html">Human–AI complementarity</a></li></ul><h2>Theories</h2><ul><li><a href="theories/dual-process-decision-making.html">Dual-Process Decision-Making</a></li></ul><h2>Methods</h2><ul><li><a href="methods/case-study.html">Case Study</a></li><li><a href="methods/questionnaire-survey.html">Questionnaire Survey</a></li><li><a href="methods/regression-analysis.html">Regression Analysis</a></li><li><a href="methods/statistical-analysis.html">Statistical Analysis</a></li></ul><h2>Closest papers</h2><ul><li><a href="2024_Guo-Pan-Li_Ai-Supported-Feedback.html">Effects of an AI-supported approach to peer feedback on university EFL students&#x27; feedback quality and writing ability</a> <span>Guo et al., 2024</span></li><li><a href="2025_Lee_Ai-Led-Class-Efl-Learner-Perceptions.html">EFL Learner Perceptions and Engagement of a Customized AI-led Class</a> <span>Lee, 2025</span></li><li><a href="2026_Deng-Zhang-Yu_Instructors-Voices.html">Real versus AI-generated instructors and human versus synthetic voices in educational videos: Impacts on perceived human-likeness, motivation, and knowledge retention</a> <span>Deng et al., 2026</span></li><li><a href="2018_Ciolacu_Early-Recognition-Machine-Learning.html">Education 4.0 - Artificial Intelligence Assisted Higher Education: Early recognition System with Machine Learning to support Students&#x27; Success</a> <span>Ciolacu, 2018</span></li><li><a href="2025_Jauhiainen-Garagorry-Guerra_Evaluating-Responses.html">Generative AI in education: ChatGPT-4 in evaluating students&#x27; written responses</a> <span>Jauhiainen &amp; Garagorry Guerra, 2025</span></li></ul></aside></div></article></main><script src="../wiki.js"></script></body></html>

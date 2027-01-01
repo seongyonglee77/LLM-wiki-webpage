@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enhancing GPT-based automated essay scoring: the impact of fine-tuning and linguistic complexity measures | Research LLM Wiki</title><meta name="description" content="Liu, Qi and Lu fine-tune GPT-3.5-turbo to rate 12,100 TOEFL11 essays from four L1 groups and find 78.3% exact agreement with human raters overall, with low agreement for low-level essays, a tendency to overrate, and small gains from adding linguistic complexity measures.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap"><link rel="stylesheet" href="../wiki.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="rail"><a class="brand" href="../index.html">Research LLM Wiki</a>
+<button class="menu" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"><form class="quick" action="../index.html" role="search"><input name="q" type="search" aria-label="Search the wiki" placeholder="Search" autocomplete="off"></form><nav aria-label="Wiki"><a href="../index.html">Search<span></span></a><a href="../papers.html" aria-current=page>Papers<span>1,138</span></a><a href="../wiki/overviews/index.html">Overviews<span>7</span></a><a href="../wiki/questions/index.html">Questions<span>5</span></a><a href="../wiki/concepts/index.html">Concepts<span>11</span></a><a href="../wiki/theories/index.html">Theories<span>165</span></a><a href="../wiki/methods/index.html">Methods<span>70</span></a><a href="../wiki/projects/index.html">Projects<span>4</span></a><a href="../about.html">About<span></span></a></nav><a class="back" href="https://seongyonglee77.github.io/research-site/">Seongyong Lee&#x27;s website</a></div></header>
+<main id="main"><article class="paper"><header><p class="kind">Paper summary</p><h1>Enhancing GPT-based automated essay scoring: the impact of fine-tuning and linguistic complexity measures</h1>
+<p class="authors">Liu, Yingying; Qi, Huilei; Lu, Xiaofei</p><p class="by">2026. <em>Computer Assisted Language Learning</em>, 39(8), 2674-2693</p>
+<p class="lead">Liu, Qi and Lu fine-tune GPT-3.5-turbo to rate 12,100 TOEFL11 essays from four L1 groups and find 78.3% exact agreement with human raters overall, with low agreement for low-level essays, a tendency to overrate, and small gains from adding linguistic complexity measures.</p>
+<p class="acts"><a class="btn solid" href="https://doi.org/10.1080/09588221.2025.2518430">Read the original paper</a></p>
+<ul class="tags"><li><a href="../index.html?q=automated essay scoring">automated essay scoring</a></li><li><a href="../index.html?q=GPT">GPT</a></li><li><a href="../index.html?q=fine-tuning">fine-tuning</a></li><li><a href="../index.html?q=linguistic complexity">linguistic complexity</a></li><li><a href="../index.html?q=L1 groups">L1 groups</a></li><li><a href="../index.html?q=TOEFL11">TOEFL11</a></li></ul></header>
+<div class="cols"><div class="text"><section><h2>At a glance</h2><dl><dt>Purpose</dt><dd><p>To evaluate the reliability, accuracy and fairness of a fine-tuned GPT model in automated essay scoring across L1 groups, and to test whether adding linguistic complexity measures improves it.</p></dd><dt>Background (Theory &amp; Literature Review)</dt><dd><p>The review covers AES systems, GPT in writing assessment, linguistic complexity and L1 influence.</p></dd><dt>Method</dt><dd><p>Automated scoring of L2 English argumentative essays from the TOEFL test, using the ETS Corpus of Non-Native Written English (TOEFL11).</p></dd><dt>Findings</dt><dd><p>78.3% exact agreement with human raters overall. Agreement for low-level essays is much lower. The model showed a general tendency to overrate essays.</p></dd><dt>Discussion &amp; Conclusion</dt><dd><p>The low-level result indicates a bias against the minority class in training data. The L1 findings may be confounded by writing-level distribution; an added controlled test set was used. Linguistic complexity integration gives marginal improvements.</p>
+<p>The authors conclude that the fine-tuned GPT model is effective for AES, with a tendency to overrate essays and performance that varies across L1 groups, and that adding linguistic complexity features gives marginal improvements.</p></dd></dl></section>
+<section class="detail"><h2>Detailed summary</h2><nav class="toc" aria-label="Sections"><a href="#d-research-problem-and-purpose">Research Problem and Purpose</a><a href="#d-gaps-research-questions">Gaps &amp; Research Questions</a><a href="#d-theoretical-framework">Theoretical Framework</a><a href="#d-methodology">Methodology</a><a href="#d-theory-literature-review">Theory &amp; Literature Review</a><a href="#d-findings">Findings</a><a href="#d-discussion">Discussion</a><a href="#d-unique-contributions">Unique Contributions</a><a href="#d-key-claims">Key Claims</a><a href="#d-limitations">Limitations</a><a href="#d-conclusion">Conclusion</a><a href="#d-future-work">Future Work</a></nav><section id="d-research-problem-and-purpose"><h3>Research Problem and Purpose</h3><p>To evaluate the reliability, accuracy and fairness of a fine-tuned GPT model in automated essay scoring across L1 groups, and to test whether adding linguistic complexity measures improves it.</p></section><section id="d-gaps-research-questions"><h3>Gaps &amp; Research Questions</h3><ul><li>research on the reliability, accuracy and fairness of finetuned GPT models in AES across different first language (L1) groups of writers is still limited
+</li><li class="quote">“research on the reliability, accuracy and fairness of finetuned GPT models in AES across different first language (L1) groups of writers is still limited”
+</li></ul></section><section id="d-theoretical-framework"><h3>Theoretical Framework</h3><p>No learning theory is named. The framework is automated essay scoring evaluation, with linguistic complexity measures as features and reliability and accuracy metrics.</p>
+<ul><li class="quote">“linguistic complexity indices only”
+</li></ul></section><section id="d-methodology"><h3>Methodology</h3><h4>Context</h4>
+<p>Automated scoring of L2 English argumentative essays from the TOEFL test, using the ETS Corpus of Non-Native Written English (TOEFL11).</p>
+<h4>Participants</h4>
+<p>Not applicable (corpus-based). The corpus has 12,100 essays from 11 L1 backgrounds; four L1 groups were analysed.</p>
+<h4>Data Sources</h4>
+<p>The TOEFL11 corpus; human ratings; linguistic complexity indices.</p>
+<h4>Procedure</h4>
+<p>Fine-tuning GPT-3.5-turbo-1106 with JSONL training and validation data, then comparing three approaches: GPT ratings only, linguistic complexity indices only, and both.</p>
+<h4>Analysis Methods</h4>
+<p>Exact agreement, Spearman correlation and quadratic weighted kappa (QWK) against human ratings; multinomial logistic regression for the complexity models.</p>
+<h4>Method Evidence</h4>
+<ul><li class="quote">“The present study uses the ETS Corpus of Non-Native Written English”
+</li></ul></section><section id="d-theory-literature-review"><h3>Theory &amp; Literature Review</h3><p>The review covers AES systems, GPT in writing assessment, linguistic complexity and L1 influence.</p>
+<ul><li class="claim">Fine-tuning and linguistic complexity measures are key approaches to enhancing GPT performance in AES.
+<ul><li class="reading">The authors' literature point.
+</li><li class="quote">“suggested fine-tuning and integrating linguistic complexity measures as key approaches to enhancing model performance”
+</li><li class="why"><b>Why it matters.</b> It sets the two approaches studied.
+</li></ul>
+</li><li class="claim">Research on the fairness of fine-tuned GPT across L1 groups is limited.
+<ul><li class="reading">The authors' gap.
+</li><li class="quote">“research on the reliability, accuracy and fairness of finetuned GPT models in AES across different first language (L1) groups of writers is still limited”
+</li><li class="why"><b>Why it matters.</b> It sets the contribution.
+</li></ul>
+</li><li class="claim">The study uses the TOEFL11 corpus.
+<ul><li class="reading">The authors' data.
+</li><li class="quote">“The present study uses the ETS Corpus of Non-Native Written English”
+</li><li class="why"><b>Why it matters.</b> It defines the data.
+</li></ul>
+</li></ul></section><section id="d-findings"><h3>Findings</h3><p>The fine-tuned model agrees with humans overall but weakly for low-level essays and tends to overrate.</p>
+<ul><li class="claim">78.3% exact agreement with human raters overall.
+<ul><li class="reading">The authors' main result.
+</li><li class="quote">“The fine-tuned GPT model achieved 78.3% exact agreement with human raters overall”
+</li><li class="why"><b>Why it matters.</b> It is the headline agreement figure.
+</li></ul>
+</li><li class="claim">Agreement for low-level essays is much lower.
+<ul><li class="reading">The authors' finding.
+</li><li class="quote">“A much lower GPT-Human agreement (25.9%) was observed for low-level essays”
+</li><li class="why"><b>Why it matters.</b> It shows the weakest case.
+</li></ul>
+</li><li class="claim">The model showed a general tendency to overrate essays.
+<ul><li class="reading">The authors' finding.
+</li><li class="quote">“The model showed a general tendency to overrate essays”
+</li><li class="why"><b>Why it matters.</b> It shows a systematic bias.
+</li></ul>
+</li></ul></section><section id="d-discussion"><h3>Discussion</h3><p>The authors discuss the low-level bias and the limits of comparing with earlier AES studies.</p>
+<ul><li class="claim">The low-level result indicates a bias against the minority class in training data.
+<ul><li class="reading">The authors' interpretation.
+</li><li class="quote">“indicating a bias against the minority class in the training dataset”
+</li><li class="why"><b>Why it matters.</b> It explains the weakness.
+</li></ul>
+</li><li class="claim">The L1 findings may be confounded by writing-level distribution; an added controlled test set was used.
+<ul><li class="reading">The authors' response to a limitation.
+</li><li class="quote">“we conducted an additional analysis using a new test dataset with a controlled distribution of writing levels”
+</li><li class="why"><b>Why it matters.</b> It strengthens the L1 claim.
+</li></ul>
+</li><li class="claim">Linguistic complexity integration gives marginal improvements.
+<ul><li class="reading">The authors' conclusion.
+</li><li class="quote">“the marginal improvements gained by integrating linguistic complexity features”
+</li><li class="why"><b>Why it matters.</b> It limits the value of complexity features.
+</li></ul>
+</li></ul></section><section id="d-unique-contributions"><h3>Unique Contributions</h3><p>Evaluates a fine-tuned GPT model for AES on four L1 groups with a comparison against linguistic-complexity models, and reports the fairness issues across groups.</p></section><section id="d-key-claims"><h3>Key Claims</h3><ul><li>The fine-tuned GPT model achieved 78.3% exact agreement with human raters overall.
+</li><li>The model showed lower reliability and accuracy for low-level essays, a minority class in the training data, and a general tendency to overrate.
+</li><li>Integrating linguistic complexity features gave marginal improvements, most notable for low-level essays.
+</li></ul></section><section id="d-limitations"><h3>Limitations</h3><p>The authors note that the levels of essays may be unevenly distributed within L1 groups, which may confound the L1 findings; they ran an additional analysis on a new test set with a controlled distribution of writing levels to address this.</p>
+<ul><li class="quote">“which may confound the findings regarding L1 effects on GPT model performance”
+</li></ul></section><section id="d-conclusion"><h3>Conclusion</h3><p>The authors conclude that the fine-tuned GPT model is effective for AES, with a tendency to overrate essays and performance that varies across L1 groups, and that adding linguistic complexity features gives marginal improvements.</p>
+<ul><li class="quote">“the marginal improvements gained by integrating linguistic complexity features”
+</li></ul></section><section id="d-future-work"><h3>Future Work</h3><ul><li>Address the imbalance of writing levels within L1 groups; the authors ran a controlled-distribution test set for this purpose.
+</li></ul></section></section>
+
+<p class="note">Summary written with AI from the paper's text. Quotations were matched to that text. The reference details still await a final check. Read and cite the original paper, not this page.</p></div>
+<aside aria-label="Connections"><h2>Overviews</h2><ul><li><a href="overviews/ai-language-education.html">AI and Language Education: A Comprehensive Map</a></li></ul><h2>Questions</h2><ul><li><a href="questions/does-ai-replace-teachers.html">Does AI Replace Teachers or Complement Them?</a></li></ul><h2>Methods</h2><ul><li><a href="methods/automated-text-analysis.html">Automated Text Analysis</a></li><li><a href="methods/computational-model-evaluation.html">Computational Model Evaluation</a></li><li><a href="methods/inferential-statistics.html">Inferential Statistics</a></li></ul><h2>Closest papers</h2><ul><li><a href="2025_Dunivin_Scaling-Hermeneutics-Qualitative-Coding-Llms.html">Scaling hermeneutics: a guide to qualitative coding with LLMs for reflexive content analysis</a> <span>Dunivin, 2025</span></li><li><a href="2026_Vo-Bui_Securing-Validity-Genai-Mediated-Essay-Writing.html">Securing validity in GenAI-mediated essay-writing assessment: an ecological study of Vietnamese EFL teachers&#x27; agency</a> <span>Vo &amp; Bui, 2026</span></li><li><a href="2024_Kim-Lu_Chatgpt-Move-Step-Fine-Tuning.html">Exploring the potential of using ChatGPT for rhetorical move-step analysis: The impact of prompt refinement, few-shot learning, and fine-tuning</a> <span>Kim &amp; Lu, 2024</span></li><li><a href="2020_Baidya-Das-Gao_Behavior-Evaluating-Task-Oriented.html">The Behavior Gap: Evaluating Zero-shot LLM Agents in Complex Task-Oriented Dialogs</a> <span>Avinash Baidya et al., 2020</span></li><li><a href="2022_Chung-Ahn_Linguistic-Features-Proficiency.html">The effect of using machine translation on linguistic features in L2 writing across proficiency levels and text genres</a> <span>Chung &amp; Ahn, 2022</span></li></ul></aside></div></article></main><script src="../wiki.js"></script></body></html>

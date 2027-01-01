@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integrating move analysis and sentence reconstruction in automated writing evaluation for L2 academic writers | Research LLM Wiki</title><meta name="description" content="Mau and Feng describe GURUS, a genre-based AWE system for L2 academic writers that classifies rhetorical moves with an XGBoost model and reconstructs sentences with a T5 generator, and report good classification and reconstruction performance on system-level measures.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap"><link rel="stylesheet" href="../wiki.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="rail"><a class="brand" href="../index.html">Research LLM Wiki</a>
+<button class="menu" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"><form class="quick" action="../index.html" role="search"><input name="q" type="search" aria-label="Search the wiki" placeholder="Search" autocomplete="off"></form><nav aria-label="Wiki"><a href="../index.html">Search<span></span></a><a href="../papers.html" aria-current=page>Papers<span>1,138</span></a><a href="../wiki/overviews/index.html">Overviews<span>7</span></a><a href="../wiki/questions/index.html">Questions<span>5</span></a><a href="../wiki/concepts/index.html">Concepts<span>11</span></a><a href="../wiki/theories/index.html">Theories<span>165</span></a><a href="../wiki/methods/index.html">Methods<span>70</span></a><a href="../wiki/projects/index.html">Projects<span>4</span></a><a href="../about.html">About<span></span></a></nav><a class="back" href="https://seongyonglee77.github.io/research-site/">Seongyong Lee&#x27;s website</a></div></header>
+<main id="main"><article class="paper"><header><p class="kind">Paper summary</p><h1>Integrating move analysis and sentence reconstruction in automated writing evaluation for L2 academic writers</h1>
+<p class="authors">Mau, Bo-Ren; Feng, Hui-Hsien</p><p class="by">2025. <em>Assessing Writing</em>, 66, 100984</p>
+<p class="lead">Mau and Feng describe GURUS, a genre-based AWE system for L2 academic writers that classifies rhetorical moves with an XGBoost model and reconstructs sentences with a T5 generator, and report good classification and reconstruction performance on system-level measures.</p>
+<p class="acts"><a class="btn solid" href="https://doi.org/10.1016/j.asw.2025.100984">Read the original paper</a></p>
+<ul class="tags"><li><a href="../index.html?q=automated writing evaluation">automated writing evaluation</a></li><li><a href="../index.html?q=move analysis">move analysis</a></li><li><a href="../index.html?q=sentence reconstruction">sentence reconstruction</a></li><li><a href="../index.html?q=academic writing">academic writing</a></li><li><a href="../index.html?q=genre-based feedback">genre-based feedback</a></li><li><a href="../index.html?q=corrective feedback">corrective feedback</a></li><li><a href="../index.html?q=ensemble learning">ensemble learning</a></li><li><a href="../index.html?q=large language models">large language models</a></li></ul></header>
+<div class="cols"><div class="text"><section><h2>At a glance</h2><dl><dt>Purpose</dt><dd><p>To address the limits of grammar-focused AWE and genre-based AWE systems by providing indirect CF through move classification and direct CF through sentence reconstruction, grounded in SLA theories.</p></dd><dt>Background (Theory &amp; Literature Review)</dt><dd><p>The paper argues that grammar-focused AWE and move-detection-only genre systems do not address academic writing well.</p></dd><dt>Method</dt><dd><p>System development and evaluation with a structured-abstract corpus.</p></dd><dt>Findings</dt><dd><p>GURUS sufficiently classifies sentence moves and reconstructs sentences while retaining semantic integrity. The system was trained on over one million sentences with OMRC moves. The system promotes learner-machine interaction through indirect and direct CF.</p></dd><dt>Discussion &amp; Conclusion</dt><dd><p>Several limitations remain for future system improvements. The paper proposes implications for academic writing instruction. The system holds promise for academic writing instruction.</p>
+<p>The authors conclude that GURUS holds promise for academic writing instruction and can support learners' genre awareness and move-based writing, subject to the stated limitations.</p></dd></dl></section>
+<section class="detail"><h2>Detailed summary</h2><nav class="toc" aria-label="Sections"><a href="#d-research-problem-and-purpose">Research Problem and Purpose</a><a href="#d-gaps-research-questions">Gaps &amp; Research Questions</a><a href="#d-theoretical-framework">Theoretical Framework</a><a href="#d-methodology">Methodology</a><a href="#d-theory-literature-review">Theory &amp; Literature Review</a><a href="#d-findings">Findings</a><a href="#d-discussion">Discussion</a><a href="#d-unique-contributions">Unique Contributions</a><a href="#d-key-claims">Key Claims</a><a href="#d-limitations">Limitations</a><a href="#d-conclusion">Conclusion</a><a href="#d-future-work">Future Work</a></nav><section id="d-research-problem-and-purpose"><h3>Research Problem and Purpose</h3><p>To address the limits of grammar-focused AWE and genre-based AWE systems by providing indirect CF through move classification and direct CF through sentence reconstruction, grounded in SLA theories.</p></section><section id="d-gaps-research-questions"><h3>Gaps &amp; Research Questions</h3><ul><li>How can a genre-based AWE system provide both indirect and direct corrective feedback for academic writing, rather than move detection alone?
+</li><li class="quote">“While genre-based AWE systems employ move analysis, they offer move detections as corrective feedback”
+</li></ul></section><section id="d-theoretical-framework"><h3>Theoretical Framework</h3><p>Interaction and activity theories of SLA, and the noticing of forms and gaps, guide the feedback design.</p>
+<ul><li class="quote">“AWE systems, drawing on interaction and activity theories of SLA, have shown efficacy”
+</li></ul></section><section id="d-methodology"><h3>Methodology</h3><h4>Context</h4>
+<p>System development and evaluation with a structured-abstract corpus.</p>
+<h4>Participants</h4>
+<p>Not applicable as a learner study; the corpus is structured medical abstracts with OMRC move labels.</p>
+<h4>Data Sources</h4>
+<p>Over one million sentences from structured abstracts with OMRC moves.</p>
+<h4>Procedure</h4>
+<p>Model training and evaluation of classification and sentence reconstruction, with a web-based system design.</p>
+<h4>Analysis Methods</h4>
+<p>F1-score, Brier score, BERTscore and human assessment.</p>
+<h4>Method Evidence</h4>
+<ul><li class="quote">“GURUS was trained on over one million sentences with OMRC moves”
+</li></ul></section><section id="d-theory-literature-review"><h3>Theory &amp; Literature Review</h3><p>The paper argues that grammar-focused AWE and move-detection-only genre systems do not address academic writing well.</p>
+<ul><li class="claim">Grammatical feedback is insufficient for complex academic discourse.
+<ul><li class="reading">The authors' argument.
+</li><li class="quote">“such feedback is apparently insufficient to address the complexities of academic discourse”
+</li><li class="why"><b>Why it matters.</b> It sets the gap.
+</li></ul>
+</li><li class="claim">Genre-based AWE systems detect moves but do not address language use issues.
+<ul><li class="reading">The authors' review of prior systems.
+</li><li class="quote">“they offer move detections as corrective feedback”
+</li><li class="why"><b>Why it matters.</b> It positions the contribution.
+</li></ul>
+</li><li class="claim">AWE systems drawing on SLA theory have shown efficacy in improving academic writing.
+<ul><li class="reading">The authors' review.
+</li><li class="quote">“drawing on interaction and activity theories of SLA, have shown efficacy”
+</li><li class="why"><b>Why it matters.</b> It grounds the design in SLA.
+</li></ul>
+</li></ul></section><section id="d-findings"><h3>Findings</h3><p>GURUS classifies moves and reconstructs sentences with good system-level results.</p>
+<ul><li class="claim">GURUS sufficiently classifies sentence moves and reconstructs sentences while retaining semantic integrity.
+<ul><li class="reading">The authors' system-level finding.
+</li><li class="quote">“The results show that GURUS sufficiently classifies sentence moves and reconstructs sentences”
+</li><li class="why"><b>Why it matters.</b> It is the main result.
+</li></ul>
+</li><li class="claim">The system was trained on over one million sentences with OMRC moves.
+<ul><li class="reading">The training data.
+</li><li class="quote">“GURUS was trained on over one million sentences with OMRC moves”
+</li><li class="why"><b>Why it matters.</b> It shows the scale of the data.
+</li></ul>
+</li><li class="claim">The system promotes learner-machine interaction through indirect and direct CF.
+<ul><li class="reading">The authors' claim about the design.
+</li><li class="quote">“prompting learners to notice discrepancies between their writing”
+</li><li class="why"><b>Why it matters.</b> It is a design claim, not a learner outcome.
+</li></ul>
+</li></ul></section><section id="d-discussion"><h3>Discussion</h3><p>The authors discuss strengths, implications and limitations.</p>
+<ul><li class="claim">Several limitations remain for future system improvements.
+<ul><li class="reading">The authors' own caveat.
+</li><li class="quote">“several limitations remain for future system improvements”
+</li><li class="why"><b>Why it matters.</b> It limits how far the results can be applied.
+</li></ul>
+</li><li class="claim">The paper proposes implications for academic writing instruction.
+<ul><li class="reading">The authors' implication.
+</li><li class="quote">“this study also discusses its implementation”
+</li><li class="why"><b>Why it matters.</b> It is a proposal, not a tested effect.
+</li></ul>
+</li><li class="claim">The system holds promise for academic writing instruction.
+<ul><li class="reading">The authors' conclusion.
+</li><li class="quote">“holds promise in academic writing instruction”
+</li><li class="why"><b>Why it matters.</b> It is a stated promise, not a measured outcome.
+</li></ul>
+</li></ul></section><section id="d-unique-contributions"><h3>Unique Contributions</h3><p>Combines move classification with sentence reconstruction as direct CF in a genre-based AWE system grounded in SLA theory.</p></section><section id="d-key-claims"><h3>Key Claims</h3><ul><li>GURUS sufficiently classifies sentence moves and reconstructs sentences while retaining semantic integrity.
+</li><li>Indirect and direct CF can promote learner-machine interaction by prompting learners to notice discrepancies.
+</li><li>Several limitations remain, including the lower accuracy of the Conclusions move.
+</li></ul></section><section id="d-limitations"><h3>Limitations</h3><p>Section 5.3 states that several limitations remain for future system improvements, including the classification of the Conclusions move (F1 below 0.80), focus, factual consistency and rhetorical accuracy in reconstruction, inter-rater reliability and analytical scope.</p>
+<ul><li class="quote">“several limitations remain for future system improvements”
+</li></ul></section><section id="d-conclusion"><h3>Conclusion</h3><p>The authors conclude that GURUS holds promise for academic writing instruction and can support learners' genre awareness and move-based writing, subject to the stated limitations.</p>
+<ul><li class="quote">“The results show that GURUS sufficiently classifies sentence moves and reconstructs sentences while retaining semantic integrity”
+</li></ul></section><section id="d-future-work"><h3>Future Work</h3><ul><li>Expanding and refining the training data, filtering ambiguous sentences, and exploring more advanced ensemble strategies.
+</li></ul></section></section>
+
+<p class="note">Summary written with AI from the paper's text. Quotations were matched to that text. The reference details still await a final check. Read and cite the original paper, not this page.</p></div>
+<aside aria-label="Connections"><h2>Overviews</h2><ul><li><a href="overviews/ai-language-education.html">AI and Language Education: A Comprehensive Map</a></li></ul><h2>Questions</h2><ul><li><a href="questions/what-makes-ai-language-learning-effective.html">What Makes AI Language Learning Effective?</a></li></ul><h2>Theories</h2><ul><li><a href="theories/interaction-hypothesis.html">Interaction Hypothesis</a></li><li><a href="theories/noticing-hypothesis.html">Noticing Hypothesis</a></li></ul><h2>Methods</h2><ul><li><a href="methods/automated-text-analysis.html">Automated Text Analysis</a></li></ul><h2>Closest papers</h2><ul><li><a href="2010_Li_Corrective-Feedback-Meta-Analysis-Sla.html">The Effectiveness of Corrective Feedback in SLA: A Meta-Analysis</a> <span>Li, 2010</span></li><li><a href="2019_Li-Vuono_Corrective-Feedback-System.html">Twenty-five years of research on oral and written corrective feedback in System</a> <span>Li &amp; Vuono, 2019</span></li><li><a href="2025_Gao-Rubin_Call-Grammar.html">CALL and Grammar Learning</a> <span>Gao &amp; Rubin, 2025</span></li><li><a href="2026_Lo-Wong-Ng_Stretching-Ai-Extended-Academic-Writing.html">Stretching AI&#x27;s reach: Assessing an AI-driven feedback system for extended academic writing</a> <span>Lo et al., 2026</span></li><li><a href="2026_Glusing-Fleckenstein-Schmidt_Llm-Feedback-Academic-Writing.html">LLM feedback for academic writing: Effects on students’ performance and engagement</a> <span>Glüsing et al., 2026</span></li></ul></aside></div></article></main><script src="../wiki.js"></script></body></html>

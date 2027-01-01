@@ -1,0 +1,54 @@
+{
+ "papers": 1138,
+ "overviews": 7,
+ "questions": 5,
+ "concepts": 11,
+ "theories": 165,
+ "methods": 70,
+ "projects": 4,
+ "build": "aac8fb3746ae",
+ "recent": [
+  {
+   "title": "Negotiating generative AI use and academic integrity in Saudi EMI higher education: A qualitative interview study of student and instructor perspectives",
+   "authors": "Mansory",
+   "year": "2026",
+   "added": "2027-01-01",
+   "url": "wiki/2026_Mansory_Negotiating-Integrity.html"
+  },
+  {
+   "title": "Digital Competencies for Effective GenAI Use in Secondary Schools: A Longitudinal Exploration of Teachers' Perspectives and Classroom Practices",
+   "authors": "Levy‐Nadav et al.",
+   "year": "2025",
+   "added": "2027-01-01",
+   "url": "wiki/2025_Levy-Nadav-Shamir-Inbal-Blau_Digital-Competencies-Genai-Secondary-Schools.html"
+  },
+  {
+   "title": "The future of AI and education: Some cautionary notes",
+   "authors": "Selwyn",
+   "year": "2022",
+   "added": "2027-01-01",
+   "url": "wiki/2022_Selwyn_Future-Cautionary.html"
+  },
+  {
+   "title": "AI literacy and its implications for prompt engineering strategies",
+   "authors": "Knoth et al.",
+   "year": "2024",
+   "added": "2027-01-01",
+   "url": "wiki/2024_Knoth-Tolzin-Janson_Literacy-Prompt.html"
+  },
+  {
+   "title": "Artificial intelligence in education: A systematic literature review",
+   "authors": "Wang et al.",
+   "year": "2024",
+   "added": "2026-12-31",
+   "url": "wiki/2024_Wang-Wang-Zhu_Systematic-Literature.html"
+  },
+  {
+   "title": "Language differences in qualitative research: is meaning lost in translation?",
+   "authors": "van Nes et al.",
+   "year": "2010",
+   "added": "2026-12-31",
+   "url": "wiki/2010_van-Nes-Abma-Jonsson_Differences-Qualitative.html"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Improve Few-Shot Voice Cloning Using Multi-Modal Learning | Research LLM Wiki</title><meta name="description" content="Zhang and Lin extend Tacotron2 with an unsupervised speech representation module and report that, in few-shot TTS and voice conversion with about two minutes of target speaker data, the multi-modal system improves over single-modal baselines on several measures.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap"><link rel="stylesheet" href="../wiki.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="rail"><a class="brand" href="../index.html">Research LLM Wiki</a>
+<button class="menu" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"><form class="quick" action="../index.html" role="search"><input name="q" type="search" aria-label="Search the wiki" placeholder="Search" autocomplete="off"></form><nav aria-label="Wiki"><a href="../index.html">Search<span></span></a><a href="../papers.html" aria-current=page>Papers<span>1,138</span></a><a href="../wiki/overviews/index.html">Overviews<span>7</span></a><a href="../wiki/questions/index.html">Questions<span>5</span></a><a href="../wiki/concepts/index.html">Concepts<span>11</span></a><a href="../wiki/theories/index.html">Theories<span>165</span></a><a href="../wiki/methods/index.html">Methods<span>70</span></a><a href="../wiki/projects/index.html">Projects<span>4</span></a><a href="../about.html">About<span></span></a></nav><a class="back" href="https://seongyonglee77.github.io/research-site/">Seongyong Lee&#x27;s website</a></div></header>
+<main id="main"><article class="paper"><header><p class="kind">Paper summary</p><h1>Improve Few-Shot Voice Cloning Using Multi-Modal Learning</h1>
+<p class="authors">Zhang, Haitong; Lin, Yue</p><p class="by">2022. <em>ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)</em>, 8317-8321</p>
+<p class="lead">Zhang and Lin extend Tacotron2 with an unsupervised speech representation module and report that, in few-shot TTS and voice conversion with about two minutes of target speaker data, the multi-modal system improves over single-modal baselines on several measures.</p>
+<p class="acts"><a class="btn solid" href="https://doi.org/10.1109/icassp43922.2022.9746233">Read the original paper</a></p>
+<ul class="tags"><li><a href="../index.html?q=few-shot voice cloning">few-shot voice cloning</a></li><li><a href="../index.html?q=multi-modal learning">multi-modal learning</a></li><li><a href="../index.html?q=speech synthesis">speech synthesis</a></li><li><a href="../index.html?q=voice conversion">voice conversion</a></li><li><a href="../index.html?q=Tacotron2">Tacotron2</a></li><li><a href="../index.html?q=unsupervised speech representation">unsupervised speech representation</a></li></ul></header>
+<div class="cols"><div class="text"><section><h2>At a glance</h2><dl><dt>Purpose</dt><dd><p>To improve few-shot voice cloning by using multi-modal learning, with an unsupervised speech representation module added to Tacotron2.</p></dd><dt>Background (Theory &amp; Literature Review)</dt><dd><p>The introduction sets out the gap in multi-modal few-shot voice cloning.</p></dd><dt>Method</dt><dd><p>Experimental comparison of the proposed multi-modal system with single-modal Tacotron2 in few-shot TTS and voice conversion.</p></dd><dt>Findings</dt><dd><p>The evaluation uses only 2 minutes of data from each target speaker. The system outperforms Tacotron2 on MCD, WER and naturalness in TTS. The experiments use VCTK recordings from 108 speakers.</p></dd><dt>Discussion &amp; Conclusion</dt><dd><p>Speaker similarity is comparable to Tacotron2 in TTS. A prior approach stops improving speaker similarity as more data is available. Multi-modal learning can significantly improve few-shot voice cloning.</p>
+<p>The authors conclude that the multi-modal system improves few-shot voice cloning over single-modal counterparts in TTS and voice conversion, with comparable speaker similarity in TTS.</p></dd></dl></section>
+<section class="detail"><h2>Detailed summary</h2><nav class="toc" aria-label="Sections"><a href="#d-research-problem-and-purpose">Research Problem and Purpose</a><a href="#d-gaps-research-questions">Gaps &amp; Research Questions</a><a href="#d-theoretical-framework">Theoretical Framework</a><a href="#d-methodology">Methodology</a><a href="#d-theory-literature-review">Theory &amp; Literature Review</a><a href="#d-findings">Findings</a><a href="#d-discussion">Discussion</a><a href="#d-unique-contributions">Unique Contributions</a><a href="#d-key-claims">Key Claims</a><a href="#d-limitations">Limitations</a><a href="#d-conclusion">Conclusion</a><a href="#d-future-work">Future Work</a></nav><section id="d-research-problem-and-purpose"><h3>Research Problem and Purpose</h3><p>To improve few-shot voice cloning by using multi-modal learning, with an unsupervised speech representation module added to Tacotron2.</p></section><section id="d-gaps-research-questions"><h3>Gaps &amp; Research Questions</h3><ul><li>most models for few-shot voice cloning are single-modal, and multi-modal few-shot voice cloning has been understudied
+</li><li class="quote">“most models for few-shot voice cloning are single-modal, and multi-modal few-shot voice cloning has been understudied”
+</li></ul></section><section id="d-theoretical-framework"><h3>Theoretical Framework</h3><p>Unsupervised speech representation learning, inspired by recent work on unsupervised speech representation, applied within a Tacotron2 sequence-to-sequence model.</p>
+<ul><li class="quote">“Inspired by the recent works on unsupervised speech representation”
+</li></ul></section><section id="d-methodology"><h3>Methodology</h3><h4>Context</h4>
+<p>Experimental comparison of the proposed multi-modal system with single-modal Tacotron2 in few-shot TTS and voice conversion.</p>
+<h4>Participants</h4>
+<p>Not applicable: the study uses speech corpus recordings from VCTK, which contains recordings from 108 speakers.</p>
+<h4>Data Sources</h4>
+<p>VCTK recordings; 2 minutes of data from each target speaker; evaluation with 100 utterances per target speaker in the TTS scenario.</p>
+<h4>Procedure</h4>
+<p>Train the proposed system with a two-stage approach, then compare TTS and voice conversion with the single-modal counterpart.</p>
+<h4>Analysis Methods</h4>
+<p>Objective and subjective evaluation of the systems, using MCD, WER, naturalness and speaker similarity.</p>
+<h4>Method Evidence</h4>
+<ul><li class="quote">“We evaluate the proposed method on voice cloning (including TTS and VC) using only 2-minute data from the target speakers”
+</li></ul></section><section id="d-theory-literature-review"><h3>Theory &amp; Literature Review</h3><p>The introduction sets out the gap in multi-modal few-shot voice cloning.</p>
+<ul><li class="claim">Few-shot voice cloning has improved significantly in recent work.
+<ul><li class="reading">The authors' context.
+</li><li class="quote">“Recently, few-shot voice cloning has achieved a significant improvement”
+</li><li class="why"><b>Why it matters.</b> It sets the state of the field.
+</li></ul>
+</li><li class="claim">Most few-shot voice cloning models are single-modal.
+<ul><li class="reading">The authors' gap statement.
+</li><li class="quote">“most models for few-shot voice cloning are single-modal”
+</li><li class="why"><b>Why it matters.</b> It motivates the multi-modal approach.
+</li></ul>
+</li><li class="claim">The system extends Tacotron2 with an unsupervised speech representation module.
+<ul><li class="reading">The authors' method.
+</li><li class="quote">“the proposed multi-modal system is built by extending Tacotron2 with an unsupervised speech representation module”
+</li><li class="why"><b>Why it matters.</b> It defines the system evaluated.
+</li></ul>
+</li></ul></section><section id="d-findings"><h3>Findings</h3><p>The results compare the proposed system with the single-modal baseline.</p>
+<ul><li class="claim">The evaluation uses only 2 minutes of data from each target speaker.
+<ul><li class="reading">The authors' experimental condition.
+</li><li class="quote">“We evaluate the proposed method on voice cloning (including TTS and VC) using only 2-minute data from the target speakers”
+</li><li class="why"><b>Why it matters.</b> It sets the few-shot condition.
+</li></ul>
+</li><li class="claim">The system outperforms Tacotron2 on MCD, WER and naturalness in TTS.
+<ul><li class="reading">The authors' main TTS result.
+</li><li class="quote">“the proposed multi-modal system out-performs its single-modal counterpart (Tacotron2) on MCD, WER, and naturalness”
+</li><li class="why"><b>Why it matters.</b> It shows the gain in TTS.
+</li></ul>
+</li><li class="claim">The experiments use VCTK recordings from 108 speakers.
+<ul><li class="reading">The authors' dataset.
+</li><li class="quote">“which contains recordings from 108 speakers”
+</li><li class="why"><b>Why it matters.</b> It shows that the evidence comes from one corpus.
+</li></ul>
+</li></ul></section><section id="d-discussion"><h3>Discussion</h3><p>The discussion covers speaker similarity and the claim of significant improvement.</p>
+<ul><li class="claim">Speaker similarity is comparable to Tacotron2 in TTS.
+<ul><li class="reading">The authors' qualification of the result.
+</li><li class="quote">“achieves a comparable performance to Tacotron2 on speaker similarity”
+</li><li class="why"><b>Why it matters.</b> It limits the TTS gain.
+</li></ul>
+</li><li class="claim">A prior approach stops improving speaker similarity as more data is available.
+<ul><li class="reading">The authors' criticism of an earlier approach.
+</li><li class="quote">“the speaker similarity stops improving as more data is available”
+</li><li class="why"><b>Why it matters.</b> It motivates the multi-modal system.
+</li></ul>
+</li><li class="claim">Multi-modal learning can significantly improve few-shot voice cloning.
+<ul><li class="reading">The authors' overall claim.
+</li><li class="quote">“Experimental results demonstrate that the proposed multi-modal learning can significantly improve the few-shot voice cloning performance”
+</li><li class="why"><b>Why it matters.</b> It states the main contribution.
+</li></ul>
+</li></ul></section><section id="d-unique-contributions"><h3>Unique Contributions</h3><p>Extends Tacotron2 with an unsupervised speech representation module for few-shot voice cloning and evaluates both TTS and voice conversion.</p></section><section id="d-key-claims"><h3>Key Claims</h3><ul><li>The proposed multi-modal system outperforms its single-modal counterpart (Tacotron2) on MCD, WER, and naturalness in few-shot TTS.
+</li><li>The system achieves comparable performance to Tacotron2 on speaker similarity in TTS.
+</li><li>Multi-modal learning can significantly improve few-shot voice cloning performance over single-modal systems.
+</li></ul></section><section id="d-limitations"><h3>Limitations</h3><p>The parse gives no limitations section. The results show comparable, not better, speaker similarity for TTS, and the experiments use one dataset (VCTK) with two target speakers in the TTS scenario.</p>
+<ul><li class="quote">“achieves a comparable performance to Tacotron2 on speaker similarity”
+</li></ul></section><section id="d-conclusion"><h3>Conclusion</h3><p>The authors conclude that the multi-modal system improves few-shot voice cloning over single-modal counterparts in TTS and voice conversion, with comparable speaker similarity in TTS.</p>
+<ul><li class="quote">“the proposed multi-modal system out-performs its single-modal counterpart (Tacotron2) on MCD, WER, and naturalness”
+</li></ul></section><section id="d-future-work"><h3>Future Work</h3><ul><li>The parse gives no explicit future-work section.
+</li></ul></section></section>
+
+<p class="note">Summary written with AI from the paper's text. Quotations were matched to that text. The reference details still await a final check. Read and cite the original paper, not this page.</p></div>
+<aside aria-label="Connections"><h2>Overviews</h2><ul><li><a href="overviews/conversational-ai-and-interaction.html">Conversational AI and Human Interaction</a></li></ul><h2>Methods</h2><ul><li><a href="methods/statistical-analysis.html">Statistical Analysis</a></li></ul><h2>Closest papers</h2><ul><li><a href="2024_Brandt-Hazel-McKinnon_Educating-Dora-Conversational.html">Educating Dora: Teaching a conversational agent to talk</a> <span>Brandt et al., 2024</span></li><li><a href="2025_Lo_Global-Englishes-Materials-Ecological.html">The educational affordances and challenges of generative AI in Global Englishes-oriented materials development and implementation: A critical ecological perspective</a> <span>Lo, 2025</span></li></ul></aside></div></article></main><script src="../wiki.js"></script></body></html>

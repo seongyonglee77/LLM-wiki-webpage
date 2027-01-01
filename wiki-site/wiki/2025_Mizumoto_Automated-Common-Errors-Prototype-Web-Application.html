@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Automated analysis of common errors in L2 learner production: Prototype web application development | Research LLM Wiki</title><meta name="description" content="Mizumoto presents Auto Error Analyzer, a prototype web app that uses Llama 3.3 to count L2 errors and calculate accuracy metrics; on 100 EFL essays its error counts agreed highly with two human raters, and it matched established tools on T-unit and clause counts, while the author stresses it is a co">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap"><link rel="stylesheet" href="../wiki.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="rail"><a class="brand" href="../index.html">Research LLM Wiki</a>
+<button class="menu" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"><form class="quick" action="../index.html" role="search"><input name="q" type="search" aria-label="Search the wiki" placeholder="Search" autocomplete="off"></form><nav aria-label="Wiki"><a href="../index.html">Search<span></span></a><a href="../papers.html" aria-current=page>Papers<span>1,138</span></a><a href="../wiki/overviews/index.html">Overviews<span>7</span></a><a href="../wiki/questions/index.html">Questions<span>5</span></a><a href="../wiki/concepts/index.html">Concepts<span>11</span></a><a href="../wiki/theories/index.html">Theories<span>165</span></a><a href="../wiki/methods/index.html">Methods<span>70</span></a><a href="../wiki/projects/index.html">Projects<span>4</span></a><a href="../about.html">About<span></span></a></nav><a class="back" href="https://seongyonglee77.github.io/research-site/">Seongyong Lee&#x27;s website</a></div></header>
+<main id="main"><article class="paper"><header><p class="kind">Paper summary</p><h1>Automated analysis of common errors in L2 learner production: Prototype web application development</h1>
+<p class="authors">Mizumoto, Atsushi</p><p class="by">2025. <em>Studies in Second Language Acquisition</em>, 47(3), 867-884</p>
+<p class="lead">Mizumoto presents Auto Error Analyzer, a prototype web app that uses Llama 3.3 to count L2 errors and calculate accuracy metrics; on 100 EFL essays its error counts agreed highly with two human raters, and it matched established tools on T-unit and clause counts, while the author stresses it is a complement to human judgment.</p>
+<p class="acts"><a class="btn solid" href="https://doi.org/10.1017/s0272263125100934">Read the original paper</a></p>
+<ul class="tags"><li><a href="../index.html?q=accuracy">accuracy</a></li><li><a href="../index.html?q=CAF">CAF</a></li><li><a href="../index.html?q=common errors">common errors</a></li><li><a href="../index.html?q=generative AI">generative AI</a></li><li><a href="../index.html?q=natural language processing">natural language processing</a></li><li><a href="../index.html?q=Llama 3.3">Llama 3.3</a></li><li><a href="../index.html?q=error analysis">error analysis</a></li></ul></header>
+<div class="cols"><div class="text"><section><h2>At a glance</h2><dl><dt>Purpose</dt><dd><p>To develop and validate a prototype web application that automates the calculation of accuracy metrics (e.g. errors per 100 words) for L2 production, to bridge a gap in assessment tools that rely on human judgment.</p></dd><dt>Background (Theory &amp; Literature Review)</dt><dd><p>The introduction and background set the gap: accuracy measurement still relies on human judgment.</p></dd><dt>Method</dt><dd><p>Development of a web app and a validation study using essays from a Japanese EFL university dataset (Mizumoto et al., 2024).</p></dd><dt>Findings</dt><dd><p>Tool error counts agreed highly with human rater judgments. The tool's T-unit and clause counts matched established tools. The tool uses a generative AI model for error detection.</p></dd><dt>Discussion &amp; Conclusion</dt><dd><p>The tool may struggle with context-dependent errors that need pragmatic or cultural awareness. The initial prototype includes only basic functionalities. The tool complements human judgment rather than replacing it.</p>
+<p>The author concludes that the tool provides researchers with a means to streamline error analysis, that it is a complementary tool, and that future versions could add lexical, cohesion, scoring and feedback features.</p></dd></dl></section>
+<section class="detail"><h2>Detailed summary</h2><nav class="toc" aria-label="Sections"><a href="#d-research-problem-and-purpose">Research Problem and Purpose</a><a href="#d-gaps-research-questions">Gaps &amp; Research Questions</a><a href="#d-theoretical-framework">Theoretical Framework</a><a href="#d-methodology">Methodology</a><a href="#d-theory-literature-review">Theory &amp; Literature Review</a><a href="#d-findings">Findings</a><a href="#d-discussion">Discussion</a><a href="#d-unique-contributions">Unique Contributions</a><a href="#d-key-claims">Key Claims</a><a href="#d-limitations">Limitations</a><a href="#d-conclusion">Conclusion</a><a href="#d-future-work">Future Work</a></nav><section id="d-research-problem-and-purpose"><h3>Research Problem and Purpose</h3><p>To develop and validate a prototype web application that automates the calculation of accuracy metrics (e.g. errors per 100 words) for L2 production, to bridge a gap in assessment tools that rely on human judgment.</p></section><section id="d-gaps-research-questions"><h3>Gaps &amp; Research Questions</h3><ul><li>bridging a gap in existing assessment tools, which traditionally require human judgment for accuracy evaluation
+</li><li class="quote">“bridging a gap in existing assessment tools, which traditionally require human judgment for accuracy evaluation”
+</li></ul></section><section id="d-theoretical-framework"><h3>Theoretical Framework</h3><p>No theory is named; the framework is CAF (complexity, accuracy, fluency) research and accuracy measurement in L2 research.</p>
+<ul><li>No direct quotation: No theory is named; the paper is a tool report within L2 accuracy measurement (CAF) research.
+</li></ul></section><section id="d-methodology"><h3>Methodology</h3><h4>Context</h4>
+<p>Development of a web app and a validation study using essays from a Japanese EFL university dataset (Mizumoto et al., 2024).</p>
+<h4>Participants</h4>
+<p>100 essays written by Japanese EFL university students (randomly selected from an existing dataset); two researchers with PhDs in applied linguistics as human raters.</p>
+<h4>Data Sources</h4>
+<p>The 100 essays; human error counts and error-type assignments; the tool's outputs; established T-unit and clause tools (L2SCA).</p>
+<h4>Procedure</h4>
+<p>Development of Auto Error Analyzer with Llama 3.3 for error detection; comparison of T-unit and clause extraction with established tools; comparison of error analysis with human raters.</p>
+<h4>Analysis Methods</h4>
+<p>Agreement between tool error counts and human judgments (r = .94); microaverage precision and recall in error detection (.96 and .94; F1 = .95); matching of T-unit and clause counts.</p>
+<h4>Method Evidence</h4>
+<ul><li class="quote">“I randomly selected 100 essays written by Japanese EFL university students”
+</li></ul></section><section id="d-theory-literature-review"><h3>Theory &amp; Literature Review</h3><p>The introduction and background set the gap: accuracy measurement still relies on human judgment.</p>
+<ul><li class="claim">The tool bridges a gap in assessment tools, which rely on human judgment for accuracy.
+<ul><li class="reading">The author's framing.
+</li><li class="quote">“bridging a gap in existing assessment tools, which traditionally require human judgment for accuracy evaluation”
+</li><li class="why"><b>Why it matters.</b> It sets the motivation.
+</li></ul>
+</li><li class="claim">The tool was designed to automate the calculation of accuracy and related metrics for L2 production.
+<ul><li class="reading">The author's description.
+</li><li class="quote">“a prototype web application designed to automate the calculation of accuracy and its related metrics for measuring second language (L2) production”
+</li><li class="why"><b>Why it matters.</b> It defines the tool's scope.
+</li></ul>
+</li><li class="claim">Accuracy is a core L2 production measure alongside complexity and fluency.
+<ul><li class="reading">The author's section heading frames accuracy as one of three measures.
+</li><li class="quote">“Complexity and fluency in L2 development research”
+</li><li class="why"><b>Why it matters.</b> It places the tool in CAF research.
+</li></ul>
+</li></ul></section><section id="d-findings"><h3>Findings</h3><p>The validation shows high agreement with human raters and matches established T-unit and clause tools.</p>
+<ul><li class="claim">Tool error counts agreed highly with human rater judgments.
+<ul><li class="reading">The author's validation result (r = .94).
+</li><li class="quote">“high agreement between the tool ' s error counts and human rater judgments”
+</li><li class="why"><b>Why it matters.</b> It supports the error counts.
+</li></ul>
+</li><li class="claim">The tool's T-unit and clause counts matched established tools.
+<ul><li class="reading">The author's validation result.
+</li><li class="quote">“T-unit and clause counts matched outputs from established tools like L2SCA”
+</li><li class="why"><b>Why it matters.</b> It supports the syntactic units.
+</li></ul>
+</li><li class="claim">The tool uses a generative AI model for error detection.
+<ul><li class="reading">The author's description.
+</li><li class="quote">“By utilizing a state-of-the-art generative AI model (Llama 3.3) for error detection”
+</li><li class="why"><b>Why it matters.</b> It names the model used.
+</li></ul>
+</li></ul></section><section id="d-discussion"><h3>Discussion</h3><p>The discussion stresses the tool's limits and the complementary role of human expertise.</p>
+<ul><li class="claim">The tool may struggle with context-dependent errors that need pragmatic or cultural awareness.
+<ul><li class="reading">The author's limitation.
+</li><li class="quote">“may struggle with more nuanced, context-dependent errors that require deeper pragmatic understanding or cultural awareness”
+</li><li class="why"><b>Why it matters.</b> It bounds the error detection.
+</li></ul>
+</li><li class="claim">The initial prototype includes only basic functionalities.
+<ul><li class="reading">The author's limitation.
+</li><li class="quote">“This initial prototype includes only basic functionalities”
+</li><li class="why"><b>Why it matters.</b> It sets the scope of the claims.
+</li></ul>
+</li><li class="claim">The tool complements human judgment rather than replacing it.
+<ul><li class="reading">The author's position.
+</li><li class="quote">“functions as a complementary tool, enhancing rather than replacing human judgment”
+</li><li class="why"><b>Why it matters.</b> It frames the intended use.
+</li></ul>
+</li></ul></section><section id="d-unique-contributions"><h3>Unique Contributions</h3><p>An open, low-cost LLM-based error analyser that outputs accuracy metrics for L2 writing, with validation against human raters and established tools.</p></section><section id="d-key-claims"><h3>Key Claims</h3><ul><li>Validation results demonstrate high agreement between the tool's error counts and human rater judgments.
+</li><li>Precision and recall in error detection were high.
+</li><li>T-unit and clause counts matched outputs from established tools.
+</li><li>The tool complements, rather than replaces, human judgment.
+</li></ul></section><section id="d-limitations"><h3>Limitations</h3><p>The author notes that the tool may struggle with context-dependent errors needing pragmatic or cultural awareness (e.g. register, genre, culturally specific expressions); that it includes only basic functionalities; and that it is a prototype.</p>
+<ul><li class="quote">“the tool has several important limitations to consider”
+</li></ul></section><section id="d-conclusion"><h3>Conclusion</h3><p>The author concludes that the tool provides researchers with a means to streamline error analysis, that it is a complementary tool, and that future versions could add lexical, cohesion, scoring and feedback features.</p>
+<ul><li class="quote">“Although the tool is not without flaws, it provides researchers with a means to streamline error analysis”
+</li></ul></section><section id="d-future-work"><h3>Future Work</h3><ul><li>Add more linguistic indices, such as lexical diversity, lexical sophistication and cohesion.
+</li><li>Add automated holistic and rubric-based scoring and tailored feedback.
+</li></ul></section></section>
+
+<p class="note">Summary written with AI from the paper's text. Quotations were matched to that text. The reference details still await a final check. Read and cite the original paper, not this page.</p></div>
+<aside aria-label="Connections"><h2>Overviews</h2><ul><li><a href="overviews/ai-language-education.html">AI and Language Education: A Comprehensive Map</a></li><li><a href="overviews/teacher-agency-and-language-technology.html">Language Technology and Teacher Agency</a></li></ul><h2>Questions</h2><ul><li><a href="questions/does-ai-replace-teachers.html">Does AI Replace Teachers or Complement Them?</a></li></ul><h2>Concepts</h2><ul><li><a href="concepts/human-ai-complementarity.html">Human–AI complementarity</a></li><li><a href="concepts/technology-affordances.html">Technology Affordances in Learning</a></li></ul><h2>Methods</h2><ul><li><a href="methods/corpus-analysis.html">Corpus Analysis</a></li><li><a href="methods/system-design-and-development.html">System Design and Development</a></li></ul><h2>Closest papers</h2><ul><li><a href="2025_Mo-Crosthwaite_Stance-Engagement.html">Exploring the affordances of generative AI large language models for stance and engagement in academic writing</a> <span>Mo &amp; Crosthwaite, 2025</span></li><li><a href="2017_Yoon-Polio_Linguistic-Development-Written-Genres.html">The Linguistic Development of Students of English as a Second Language in Two Written Genres</a> <span>Yoon &amp; Polio, 2017</span></li><li><a href="2026_Gu-Zhou-Huang_Logo-Pedagogy.html">Investigating generative artificial intelligence’s role in logo design pedagogy: effects on learning experience and outcomes</a> <span>Gu et al., 2026</span></li><li><a href="2026_Lai-Qin-Jiang_Agency-Self-Directed-Informal.html">Preservice language teachers&#x27; agency in self-directed informal learning with GenAI</a> <span>Lai et al., 2026</span></li><li><a href="2026_Nakai-Shintani_Ai-Reformulation-Written-Feedback.html">From &#x27;Nativelike&#x27; to Practical: Comparing Human and AI Reformulation as Written Feedback</a> <span>Nakai &amp; Shintani, 2026</span></li></ul></aside></div></article></main><script src="../wiki.js"></script></body></html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exploring the potential of using ChatGPT for rhetorical move-step analysis: The impact of prompt refinement, few-shot learning, and fine-tuning | Research LLM Wiki</title><meta name="description" content="Fine-tuning GPT-3.5 on 40 or 80 annotated introductions annotated moves and steps far more accurately than prompting alone.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap"><link rel="stylesheet" href="../wiki.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="rail"><a class="brand" href="../index.html">Research LLM Wiki</a>
+<button class="menu" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"><form class="quick" action="../index.html" role="search"><input name="q" type="search" aria-label="Search the wiki" placeholder="Search" autocomplete="off"></form><nav aria-label="Wiki"><a href="../index.html">Search<span></span></a><a href="../papers.html" aria-current=page>Papers<span>1,138</span></a><a href="../wiki/overviews/index.html">Overviews<span>7</span></a><a href="../wiki/questions/index.html">Questions<span>5</span></a><a href="../wiki/concepts/index.html">Concepts<span>11</span></a><a href="../wiki/theories/index.html">Theories<span>165</span></a><a href="../wiki/methods/index.html">Methods<span>70</span></a><a href="../wiki/projects/index.html">Projects<span>4</span></a><a href="../about.html">About<span></span></a></nav><a class="back" href="https://seongyonglee77.github.io/research-site/">Seongyong Lee&#x27;s website</a></div></header>
+<main id="main"><article class="paper"><header><p class="kind">Paper summary</p><h1>Exploring the potential of using ChatGPT for rhetorical move-step analysis: The impact of prompt refinement, few-shot learning, and fine-tuning</h1>
+<p class="authors">Kim, Minjin; Lu, Xiaofei</p><p class="by">2024. <em>Journal of English for Academic Purposes</em>, 71, 101422</p>
+<p class="lead">Fine-tuning GPT-3.5 on 40 or 80 annotated introductions annotated moves and steps far more accurately than prompting alone.</p>
+<p class="acts"><a class="btn solid" href="https://doi.org/10.1016/j.jeap.2024.101422">Read the original paper</a></p>
+<ul class="tags"><li><a href="../index.html?q=ChatGPT">ChatGPT</a></li><li><a href="../index.html?q=genre analysis">genre analysis</a></li><li><a href="../index.html?q=rhetorical moves">rhetorical moves</a></li><li><a href="../index.html?q=automated annotation">automated annotation</a></li><li><a href="../index.html?q=fine-tuning">fine-tuning</a></li><li><a href="../index.html?q=prompt refinement">prompt refinement</a></li><li><a href="../index.html?q=EAP">EAP</a></li></ul></header>
+<div class="cols"><div class="text"><section><h2>At a glance</h2><dl><dt>Purpose</dt><dd><p>To test how prompt refinement, three-shot learning and fine-tuning affect GPT-3.5 accuracy in move-step annotation.</p></dd><dt>Background (Theory &amp; Literature Review)</dt><dd><p>Genre analysis and tools.</p></dd><dt>Method</dt><dd><p>Research article introductions in applied linguistics, with small psychology and anthropology test sets.</p></dd><dt>Findings</dt><dd><p>Refined prompt with three examples helped most among base settings. Fine-tuning raised accuracy sharply. Doubling training data did not differ significantly.</p></dd><dt>Discussion &amp; Conclusion</dt><dd><p>Base accuracy remained low. Rare steps were harder. Learners can check the tool's annotations.</p>
+<p>The authors see fine-tuned models as useful for large-scale genre research and teaching.</p></dd></dl></section>
+<section class="detail"><h2>Detailed summary</h2><nav class="toc" aria-label="Sections"><a href="#d-research-problem-and-purpose">Research Problem and Purpose</a><a href="#d-gaps-research-questions">Gaps &amp; Research Questions</a><a href="#d-theoretical-framework">Theoretical Framework</a><a href="#d-methodology">Methodology</a><a href="#d-theory-literature-review">Theory &amp; Literature Review</a><a href="#d-findings">Findings</a><a href="#d-discussion">Discussion</a><a href="#d-unique-contributions">Unique Contributions</a><a href="#d-key-claims">Key Claims</a><a href="#d-limitations">Limitations</a><a href="#d-conclusion">Conclusion</a><a href="#d-future-work">Future Work</a></nav><section id="d-research-problem-and-purpose"><h3>Research Problem and Purpose</h3><p>To test how prompt refinement, three-shot learning and fine-tuning affect GPT-3.5 accuracy in move-step annotation.</p></section><section id="d-gaps-research-questions"><h3>Gaps &amp; Research Questions</h3><ul><li>How far do few-shot learning and prompt refinement improve base-model annotation?
+</li><li>How far does fine-tuning improve it?
+</li><li class="quote">“no study has explored the possibility of using ChatGPT for rhetorical move-step analysis.”
+</li></ul></section><section id="d-theoretical-framework"><h3>Theoretical Framework</h3><p>Swales' Create-a-Research-Space model and ESP genre analysis.</p>
+<ul><li class="quote">“modified version of Swales ' (1990) Create-a-Research-Space model”
+</li></ul></section><section id="d-methodology"><h3>Methodology</h3><h4>Context</h4>
+<p>Research article introductions in applied linguistics, with small psychology and anthropology test sets.</p>
+<h4>Participants</h4>
+<p>100 introductions (80 training, 10 validation, 10 test); extra sets of 10 each.</p>
+<h4>Data Sources</h4>
+<p>Manually annotated COSSRAI corpus.</p>
+<h4>Procedure</h4>
+<p>Initial prompt, refinement on validation errors, four base-model settings, two fine-tuned models.</p>
+<h4>Analysis Methods</h4>
+<p>Precision, recall, F1, accuracy and McNemar tests.</p>
+<h4>Method Evidence</h4>
+<ul><li class="quote">“with 80 for training, 10 for validation, and 10 for testing.”
+</li></ul></section><section id="d-theory-literature-review"><h3>Theory &amp; Literature Review</h3><p>Genre analysis and tools.</p>
+<ul><li class="claim">Manual coding limits scale.
+<ul><li class="reading">Motivation.
+</li><li class="quote">“its scale is often limited by the time-consuming nature of manual coding”
+</li><li class="why"><b>Why it matters.</b> Research capacity.
+</li></ul>
+</li><li class="claim">Older tools miss context.
+<ul><li class="reading">Limit of prior tools.
+</li><li class="quote">“they only rely on features based on bag of clusters and n-grams”
+</li><li class="why"><b>Why it matters.</b> Rationale.
+</li></ul>
+</li><li class="claim">Human agreement is lower for steps.
+<ul><li class="reading">Reference point.
+</li><li class="quote">“91.7% for moves and 72.1% for steps.”
+</li><li class="why"><b>Why it matters.</b> Reading model accuracy.
+</li></ul>
+</li></ul></section><section id="d-findings"><h3>Findings</h3><p>Accuracy results.</p>
+<ul><li class="claim">Refined prompt with three examples helped most among base settings.
+<ul><li class="reading">Modest gain.
+</li><li class="quote">“combining the refined prompt with three-shot learning led to the greatest performance improvement”
+</li><li class="why"><b>Why it matters.</b> Prompting limits.
+</li></ul>
+</li><li class="claim">Fine-tuning raised accuracy sharply.
+<ul><li class="reading">Main result.
+</li><li class="quote">“the fine-tuned models demonstrated substantially improved performance”
+</li><li class="why"><b>Why it matters.</b> Adaptation.
+</li></ul>
+</li><li class="claim">Doubling training data did not differ significantly.
+<ul><li class="reading">40 texts may suffice for moves.
+</li><li class="quote">“The two fine-tuned models ' performance did not differ significantly”
+</li><li class="why"><b>Why it matters.</b> Effort.
+</li></ul>
+</li></ul></section><section id="d-discussion"><h3>Discussion</h3><p>Implications.</p>
+<ul><li class="claim">Base accuracy remained low.
+<ul><li class="reading">Prompting is insufficient.
+</li><li class="quote">“The overall accuracy, however, was still low”
+</li><li class="why"><b>Why it matters.</b> Practice.
+</li></ul>
+</li><li class="claim">Rare steps were harder.
+<ul><li class="reading">Class imbalance.
+</li><li class="quote">“the training data for Move 2 and these four steps were relatively scarce.”
+</li><li class="why"><b>Why it matters.</b> Sampling.
+</li></ul>
+</li><li class="claim">Learners can check the tool's annotations.
+<ul><li class="reading">Pedagogical use.
+</li><li class="quote">“learners can collaboratively investigate the accuracy of the automated annotations.”
+</li><li class="why"><b>Why it matters.</b> EAP teaching.
+</li></ul>
+</li></ul></section><section id="d-unique-contributions"><h3>Unique Contributions</h3><p>First test, by their account, of ChatGPT for move-step annotation.</p></section><section id="d-key-claims"><h3>Key Claims</h3><ul><li>Base-model step accuracy stayed at or below about a quarter.
+</li><li>Fine-tuning reached 92.3% for moves and 80.2% for steps with 80 training texts.
+</li><li>Move 2 and some rare or weakly marked steps remained hard.
+</li><li>Move accuracy held in two related disciplines.
+</li></ul></section><section id="d-limitations"><h3>Limitations</h3><p>Stated: one main discipline, only two prompts, parameters and training size not explored, limited repetition.</p>
+<ul><li class="quote">“we limited our investigation to a single discipline”
+</li></ul></section><section id="d-conclusion"><h3>Conclusion</h3><p>The authors see fine-tuned models as useful for large-scale genre research and teaching.</p>
+<ul><li class="quote">“fine-tuning achieved more competitive and satisfactory accuracy”
+</li></ul></section><section id="d-future-work"><h3>Future Work</h3><ul><li>More disciplines.
+</li><li>Iterative prompts.
+</li><li>Parameters, training size and temperature.
+</li></ul></section></section>
+
+<p class="note">Summary written with AI from the paper's text. Quotations were matched to that text. The reference details still await a final check. Read and cite the original paper, not this page.</p></div>
+<aside aria-label="Connections"><h2>Overviews</h2><ul><li><a href="overviews/ai-language-education.html">AI and Language Education: A Comprehensive Map</a></li></ul><h2>Concepts</h2><ul><li><a href="concepts/human-ai-complementarity.html">Human–AI complementarity</a></li></ul><h2>Methods</h2><ul><li><a href="methods/document-analysis.html">Document Analysis</a></li><li><a href="methods/inferential-statistics.html">Inferential Statistics</a></li></ul><h2>Closest papers</h2><ul><li><a href="2026_Liu-Qi-Lu_Gpt-Essay-Scoring-Linguistic-Complexity.html">Enhancing GPT-based automated essay scoring: the impact of fine-tuning and linguistic complexity measures</a> <span>Liu et al., 2026</span></li><li><a href="2024_Choi-Kim-Lee_Instructional-Design-Strengths.html">Utilizing Generative AI for Instructional Design: Exploring Strengths, Weaknesses, Opportunities, and Threats</a> <span>Choi et al., 2024</span></li><li><a href="2026_Altay-Aykut-Kolay-Yoney_Eap-Literacies-Genai-Based-Curriculum-Design.html">Pre-service EFL teachers&#x27; EAP literacies: A transition to GenAI-based curriculum design</a> <span>Altay et al., 2026</span></li><li><a href="2026_Aryadoust-Wong-Zhang_Automatic-Conversational-Assessment-Gpt-Speaking-Assessment.html">Automatic conversational assessment using a GPT-based model for EAP speaking</a> <span>Aryadoust et al., 2026</span></li><li><a href="2024_Banihashem-Kerman-Noroozi_Sources-Peer-Generated-Ai-Generated.html">Feedback sources in essay writing: Peer-generated or AI-generated feedback?</a> <span>Banihashem et al., 2024</span></li></ul></aside></div></article></main><script src="../wiki.js"></script></body></html>

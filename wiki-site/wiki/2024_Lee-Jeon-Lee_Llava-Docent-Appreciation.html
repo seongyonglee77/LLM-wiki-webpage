@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LLaVA-docent: Instruction tuning with multimodal large language model to support art appreciation education | Research LLM Wiki</title><meta name="description" content="Lee et al. develop LLaVA-Docent, a LLaVA-based multimodal chatbot fine-tuned on about 1,000 GPT-4-generated art appreciation dialogues, and compare it with GPT-4 (few-shot) in a researcher-led evaluation, finding that LLaVA asks one question at a time but repeats questions and gives inaccurate artwo">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&amp;display=swap"><link rel="stylesheet" href="../wiki.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="rail"><a class="brand" href="../index.html">Research LLM Wiki</a>
+<button class="menu" aria-expanded="false" aria-controls="menu">Menu</button><div id="menu"><form class="quick" action="../index.html" role="search"><input name="q" type="search" aria-label="Search the wiki" placeholder="Search" autocomplete="off"></form><nav aria-label="Wiki"><a href="../index.html">Search<span></span></a><a href="../papers.html" aria-current=page>Papers<span>1,138</span></a><a href="../wiki/overviews/index.html">Overviews<span>7</span></a><a href="../wiki/questions/index.html">Questions<span>5</span></a><a href="../wiki/concepts/index.html">Concepts<span>11</span></a><a href="../wiki/theories/index.html">Theories<span>165</span></a><a href="../wiki/methods/index.html">Methods<span>70</span></a><a href="../wiki/projects/index.html">Projects<span>4</span></a><a href="../about.html">About<span></span></a></nav><a class="back" href="https://seongyonglee77.github.io/research-site/">Seongyong Lee&#x27;s website</a></div></header>
+<main id="main"><article class="paper"><header><p class="kind">Paper summary</p><h1>LLaVA-docent: Instruction tuning with multimodal large language model to support art appreciation education</h1>
+<p class="authors">Lee, Unggi; Jeon, Minji; Lee, Yunseo; Byun, Gyuri; Son, Yoorim; Shin, Jaeyoon; Ko, Hongkyu; Kim, Hyeoncheol</p><p class="by">2024. <em>Computers and Education: Artificial Intelligence</em>, 7, 100297</p>
+<p class="lead">Lee et al. develop LLaVA-Docent, a LLaVA-based multimodal chatbot fine-tuned on about 1,000 GPT-4-generated art appreciation dialogues, and compare it with GPT-4 (few-shot) in a researcher-led evaluation, finding that LLaVA asks one question at a time but repeats questions and gives inaccurate artwork information.</p>
+<p class="acts"><a class="btn solid" href="https://doi.org/10.1016/j.caeai.2024.100297">Read the original paper</a></p>
+<ul class="tags"><li><a href="../index.html?q=Art appreciation education">Art appreciation education</a></li><li><a href="../index.html?q=Multimodal large language model">Multimodal large language model</a></li><li><a href="../index.html?q=Instruction tuning">Instruction tuning</a></li></ul></header>
+<div class="cols"><div class="text"><section><h2>At a glance</h2><dl><dt>Purpose</dt><dd><p>To design and develop a multimodal LLM tutor for art appreciation education and to evaluate its dialogue behaviour against GPT-4 with Anderson's critical stages and interaction-style coding.</p></dd><dt>Background (Theory &amp; Literature Review)</dt><dd><p>The introduction argues that art appreciation is hard to scale in K-12 settings and that a generative AI partner could support it.</p></dd><dt>Method</dt><dd><p>Design and development research (DDR) Type 1, following Richey and Klein (2014), with six phases from prototype to field testing; the study is framed as an educational tool development project.</p></dd><dt>Findings</dt><dd><p>LLaVA-Docent moves through the stages of appreciation in order, asking questions step by step. LLaVA-Docent repeats the same questions in Stage 3, which the authors read as a lack of diverse questioning. LLaVA-Docent gives positive feedback whatever the accuracy of the user's statement.</p></dd><dt>Discussion &amp; Conclusion</dt><dd><p>The model was evaluated by alpha-testing conducted by the researchers. The research is limited by the lack of implementation in actual educational settings. LLaVA-Docent democratises interactive art appreciation and makes it more accessible to a broader audience.</p>
+<p>The authors conclude that LLaVA-Docent shows notable strengths in user engagement and accessibility in art education compared with GPT-4 (few-shot). They note that the study is limited to lab-style evaluation, with a small dataset, no inter-rater statistics and no classroom testing.</p></dd></dl></section>
+<section class="detail"><h2>Detailed summary</h2><nav class="toc" aria-label="Sections"><a href="#d-research-problem-and-purpose">Research Problem and Purpose</a><a href="#d-gaps-research-questions">Gaps &amp; Research Questions</a><a href="#d-theoretical-framework">Theoretical Framework</a><a href="#d-methodology">Methodology</a><a href="#d-theory-literature-review">Theory &amp; Literature Review</a><a href="#d-findings">Findings</a><a href="#d-discussion">Discussion</a><a href="#d-unique-contributions">Unique Contributions</a><a href="#d-key-claims">Key Claims</a><a href="#d-limitations">Limitations</a><a href="#d-conclusion">Conclusion</a><a href="#d-future-work">Future Work</a></nav><section id="d-research-problem-and-purpose"><h3>Research Problem and Purpose</h3><p>To design and develop a multimodal LLM tutor for art appreciation education and to evaluate its dialogue behaviour against GPT-4 with Anderson's critical stages and interaction-style coding.</p></section><section id="d-gaps-research-questions"><h3>Gaps &amp; Research Questions</h3><ul><li>Whether the optimal size of the dataset can be found that balances effectiveness and efficiency, as the authors propose.
+</li><li>How LLaVA-Docent performs in real K-12 classrooms, which the authors say remains unexplored.
+</li><li>How to reduce hallucinated artwork information, for example through retrieval-augmented generation, which the authors propose but do not test.
+</li><li class="quote">“the evaluation methodology employed in this study had limitations in terms of statistical rigor and scope”
+</li></ul></section><section id="d-theoretical-framework"><h3>Theoretical Framework</h3><p>Constructivist art appreciation: Anderson's (1993) critical stages of appreciation, combined with scaffolding, Vygotsky's zone of proximal development and visual literacy research. The authors argue that museums and schools should adopt constructivist theory to help viewers connect artworks to their own lives.</p>
+<ul><li class="quote">“should adopt constructivist theory to help viewers connect artworks to their personal lives”
+</li></ul></section><section id="d-methodology"><h3>Methodology</h3><h4>Context</h4>
+<p>Design and development research (DDR) Type 1, following Richey and Klein (2014), with six phases from prototype to field testing; the study is framed as an educational tool development project.</p>
+<h4>Participants</h4>
+<p>Six researchers led dialogues with LLaVA-Docent and GPT-4 over three trials of 20 turns each (360 turns in total). Two art education experts independently coded Anderson's stages. Subject matter experts were interviewed in Phases 2 and 3; their numbers are in Table 1, which was not extracted.</p>
+<h4>Data Sources</h4>
+<p>Semi-structured interviews with subject matter experts; GPT-4-generated virtual dialogue dataset (1,000 dialogues, Phase 4); dialogue transcripts from LLaVA-Docent, GPT-4 (few-shot) and GPT-4 (zero-shot).</p>
+<h4>Procedure</h4>
+<p>Phase 1 builds a prototype; Phase 2 reviews the literature and interviews SMEs to build Data Design Framework Version 1; Phase 3 validates and revises it to Version 2; Phase 4 generates the dialogue dataset with GPT-4; Phase 5 trains LLaVA-Docent in two stages (pre-training and fine-tuning, Table 2); Phase 6 evaluates it against GPT-4 with Anderson's stages and interaction-style coding.</p>
+<h4>Analysis Methods</h4>
+<p>Quantitative counts of dialogue turns per Anderson stage (Table 9); qualitative coding of questions, utterances and feedback (Seedhouse, 2004), with cross-checking between researchers; thematic analysis (Braun and Clarke, 2006) in the SME interviews.</p>
+<h4>Method Evidence</h4>
+<ul><li class="quote">“Qualitatively, dialogues were analyzed using a coding scheme by two pairs of researchers”
+</li></ul></section><section id="d-theory-literature-review"><h3>Theory &amp; Literature Review</h3><p>The introduction argues that art appreciation is hard to scale in K-12 settings and that a generative AI partner could support it.</p>
+<ul><li class="claim">Museums and educational institutions are argued to need constructivist approaches so that viewers connect art to their lives.
+<ul><li class="reading">The authors cite Hein (1999) for this argument.
+</li><li class="quote">“should adopt constructivist theory to help viewers connect artworks to their personal lives”
+</li><li class="why"><b>Why it matters.</b> It sets the pedagogical basis for the dialogue design.
+</li></ul>
+</li><li class="claim">Individualised feedback in classrooms is limited by teacher workload, which reduces opportunities for deeper engagement with art.
+<ul><li class="reading">The authors' account of the problem, supported by citations to high student-to-teacher ratios and limited discussion time.
+</li><li class="quote">“resulting in fewer opportunities for deeper engagement with art”
+</li><li class="why"><b>Why it matters.</b> It gives the practical motivation for an AI tutor.
+</li></ul>
+</li><li class="claim">In K-12 settings these solutions remain challenging to apply.
+<ul><li class="reading">The authors say that museum-style verbal and practical activities are hard to carry out in schools.
+</li><li class="quote">“Nevertheless, these solutions remain challenging in K-12 settings”
+</li><li class="why"><b>Why it matters.</b> It justifies a school-focused tool.
+</li></ul>
+</li></ul></section><section id="d-findings"><h3>Findings</h3><p>The results compare LLaVA-Docent with GPT-4 (few-shot) on stage progression, question style and feedback.</p>
+<ul><li class="claim">LLaVA-Docent moves through the stages of appreciation in order, asking questions step by step.
+<ul><li class="reading">Sequential progression is presented as an advantage of LLaVA over GPT-4, which is more cyclical.
+</li><li class="quote">“LLaVA typically progresses through the stages of appreciation sequentially, asking questions step by step”
+</li><li class="why"><b>Why it matters.</b> It supports the sequencing design of the tutor.
+</li></ul>
+</li><li class="claim">LLaVA-Docent repeats the same questions in Stage 3, which the authors read as a lack of diverse questioning.
+<ul><li class="reading">Table 9 shows 115 of LLaVA's 180 turns in Stage 3, against 42 for GPT-4 (few-shot).
+</li><li class="quote">“LLaVA repeated the same questions in stage 3”
+</li><li class="why"><b>Why it matters.</b> It is one of the clearest failure modes in the evaluation.
+</li></ul>
+</li><li class="claim">LLaVA-Docent gives positive feedback whatever the accuracy of the user's statement.
+<ul><li class="reading">The authors judge GPT-4 (few-shot) feedback more genuine, because it does not endorse incorrect interpretations.
+</li><li class="quote">“LLaVA typically provided positive feedback regardless of the accuracy of the user”
+</li><li class="why"><b>Why it matters.</b> It limits the tutor's use for correcting learners.
+</li></ul>
+</li></ul></section><section id="d-discussion"><h3>Discussion</h3><p>The Discussion presents theoretical implications for DDR and recommends future development, while acknowledging several limitations.</p>
+<ul><li class="claim">The model was evaluated by alpha-testing conducted by the researchers.
+<ul><li class="reading">The evaluation was internal, with no students, so the classroom effect is untested.
+</li><li class="quote">“alpha-testing conducted by the researchers”
+</li><li class="why"><b>Why it matters.</b> It limits what the results can say about learning.
+</li></ul>
+</li><li class="claim">The research is limited by the lack of implementation in actual educational settings.
+<ul><li class="reading">The authors acknowledge that K-12 classroom effects are unexplored.
+</li><li class="quote">“the research is limited by the lack of implementation in actual educational settings”
+</li><li class="why"><b>Why it matters.</b> It is the main external-validity limit.
+</li></ul>
+</li><li class="claim">LLaVA-Docent democratises interactive art appreciation and makes it more accessible to a broader audience.
+<ul><li class="reading">A broad claim about access, which the study does not test.
+</li><li class="quote">“democratizes interactive art appreciation and makes it more accessible to a broader audience”
+</li><li class="why"><b>Why it matters.</b> It is an aspirational claim to treat with caution.
+</li></ul>
+</li></ul></section><section id="d-unique-contributions"><h3>Unique Contributions</h3><p>A documented DDR process for building an MLLM art-appreciation tutor, including a data design framework derived from SME interviews, a synthetic GPT-4 dialogue dataset structured by Anderson's stages, and an evaluation that compares dialogue style with a larger model.</p></section><section id="d-key-claims"><h3>Key Claims</h3><ul><li>LLaVA-Docent progresses through the stages of art appreciation sequentially, asking one question at a time.
+</li><li>LLaVA-Docent repeats the same questions, spends many turns in Stage 3 (115 of 180 turns), and reaches the later stages less often.
+</li><li>LLaVA-Docent gives inaccurate artwork information, which the authors attribute to hallucination.
+</li><li>GPT-4 (few-shot) gives more varied, scaffolded questions and more supportive feedback, but its turns are longer.
+</li><li>A small model like LLaVA-Docent is noteworthy for privacy and deployment on educational devices.
+</li></ul></section><section id="d-limitations"><h3>Limitations</h3><p>The evaluation was conducted by researchers and two experts, with no student participants and no real classroom use. No inter-rater statistic such as Cohen's kappa was reported. The training data are 1,000 synthetic dialogues. LLaVA-Docent's 13B base is compared with GPT-4, which the authors acknowledge is likely much larger. The model gave inaccurate artwork information, which the authors attribute to hallucination.</p>
+<ul><li class="quote">“the research is limited by the lack of implementation in actual educational settings”
+</li></ul></section><section id="d-conclusion"><h3>Conclusion</h3><p>The authors conclude that LLaVA-Docent shows notable strengths in user engagement and accessibility in art education compared with GPT-4 (few-shot). They note that the study is limited to lab-style evaluation, with a small dataset, no inter-rater statistics and no classroom testing.</p>
+<ul><li class="quote">“demonstrated notable strengths in fostering user engagement”
+</li></ul></section><section id="d-future-work"><h3>Future Work</h3><ul><li>Adopt a recursive process that lets students move back and forth between appreciation stages.
+</li><li>Expand the dataset in quantity and quality, and collect real human docent dialogues.
+</li><li>Add retrieval-augmented generation to reduce hallucinated artwork information.
+</li><li>Add a portfolio-like archive of students' appreciation work.
+</li></ul></section></section>
+
+<p class="note">Summary written with AI from the paper's text. Quotations were matched to that text. The reference details still await a final check. Read and cite the original paper, not this page.</p></div>
+<aside aria-label="Connections"><h2>Overviews</h2><ul><li><a href="overviews/conversational-ai-and-interaction.html">Conversational AI and Human Interaction</a></li></ul><h2>Questions</h2><ul><li><a href="questions/how-should-teachers-design-genai-tasks.html">How Should Teachers Design GenAI Tasks?</a></li></ul><h2>Concepts</h2><ul><li><a href="concepts/technology-affordances.html">Technology Affordances in Learning</a></li></ul><h2>Theories</h2><ul><li><a href="theories/constructivism.html">Constructivism</a></li></ul><h2>Methods</h2><ul><li><a href="methods/interviews.html">Interviews</a></li><li><a href="methods/qualitative-content-analysis.html">Qualitative Content Analysis</a></li><li><a href="methods/thematic-analysis.html">Thematic Analysis</a></li></ul><h2>Closest papers</h2><ul><li><a href="2025_Alsofyani-Barzanji_Chatgpt-Generated-Feedback-Saudi.html">The Effects of ChatGPT-Generated Feedback on Saudi EFL Learners&#x27; Writing Skills and Perception at the Tertiary Level: A Mixed-Methods Study</a> <span>Alsofyani &amp; Barzanji, 2025</span></li><li><a href="2024_Hieu-Thao_Fairy-Tale-Retelling-Vietnamese-Efl-Teachers.html">Exploring the Impact of AI in Language Education: Vietnamese EFL Teachers&#x27; Views on Using ChatGPT for Fairy Tale Retelling Tasks</a> <span>Hieu &amp; Thao, 2024</span></li><li><a href="2024_Punar-Ozcelik-Yangin-Eksi_Chatgpt-Writing-Assistant.html">Cultivating writing skills: the role of ChatGPT as a learning assistant—a case study</a> <span>Punar Özçelik &amp; Yangın Ekşi, 2024</span></li><li><a href="2025_Muniandy-Selvanathan_Chatgpt-Partnering-Esl-Speaking.html">ChatGPT, a partnering tool to improve ESL learners&#x27; speaking skills: Case study in a Public University, Malaysia</a> <span>Muniandy &amp; Selvanathan, 2025</span></li><li><a href="2010_Huang-Rauch-Liaw_Virtual-Reality-Constructivist.html">Investigating learners&#x27; attitudes toward virtual reality learning environments: Based on a constructivist approach</a> <span>Huang et al., 2010</span></li></ul></aside></div></article></main><script src="../wiki.js"></script></body></html>
